@@ -1,0 +1,599 @@
+{
+  "contract_version": "1",
+  "note": "Shared by the four estimation skills. Every copy must be byte-identical; a record or profile made under another contract_version is not comparable.",
+  "scope_weights": {
+    "api_route_count": 1,
+    "public_api_operation_count": 1,
+    "ui_screen_or_page_count": 1,
+    "cli_command_count": 1,
+    "scheduled_job_count": 2,
+    "event_consumer_count": 2,
+    "domain_entity_count": 1,
+    "db_table_or_collection_count": 1,
+    "external_integration_count": 3,
+    "datastore_count": 4,
+    "deployment_component_count": 3,
+    "config_key_count": 0.25,
+    "permission_or_role_count": 1,
+    "platform_target_count": 2
+  },
+  "aci": {
+    "weights": {
+      "code_size": 0.2,
+      "control_flow": 0.25,
+      "architecture": 0.2,
+      "scope": 0.25,
+      "maintainability_risk": 0.1
+    },
+    "terms": {
+      "code_size": [
+        [
+          "production_sloc",
+          "log",
+          1000,
+          1000000,
+          0.7
+        ],
+        [
+          "source_file_count",
+          "log",
+          50,
+          10000,
+          0.2
+        ],
+        [
+          "language_count",
+          "linear",
+          1,
+          8,
+          0.1
+        ]
+      ],
+      "control_flow": [
+        [
+          "p95_cyclomatic",
+          "linear",
+          3,
+          25,
+          0.45
+        ],
+        [
+          "avg_cyclomatic",
+          "linear",
+          1.5,
+          8,
+          0.25
+        ],
+        [
+          "function_pct_cc_gt_10",
+          "linear",
+          0,
+          0.25,
+          0.2
+        ],
+        [
+          "max_cyclomatic",
+          "linear",
+          10,
+          80,
+          0.1
+        ]
+      ],
+      "architecture": [
+        [
+          "cycles_per_module",
+          "linear",
+          0,
+          1,
+          0.35
+        ],
+        [
+          "largest_scc_pct",
+          "linear",
+          0.02,
+          0.3,
+          0.25
+        ],
+        [
+          "p95_module_fanout",
+          "linear",
+          2,
+          25,
+          0.25
+        ],
+        [
+          "import_edges_per_module",
+          "linear",
+          2,
+          20,
+          0.15
+        ]
+      ],
+      "scope": [
+        [
+          "scope_units",
+          "log",
+          5,
+          1000,
+          1.0
+        ]
+      ],
+      "maintainability_risk": [
+        [
+          "duplication_pct",
+          "linear",
+          0.03,
+          0.2,
+          0.35
+        ],
+        [
+          "large_file_pct",
+          "linear",
+          0.02,
+          0.2,
+          0.25
+        ],
+        [
+          "test_gap_ratio",
+          "linear",
+          0,
+          1,
+          0.25
+        ],
+        [
+          "issue_marker_density_per_ksloc",
+          "linear",
+          0,
+          10,
+          0.15
+        ]
+      ]
+    },
+    "coverage_gate": {
+      "control_flow": "control_flow_coverage",
+      "architecture": "import_graph_coverage"
+    },
+    "min_coverage": 0.8,
+    "categories": [
+      [
+        20,
+        "Trivial"
+      ],
+      [
+        40,
+        "Simple"
+      ],
+      [
+        60,
+        "Moderate"
+      ],
+      [
+        80,
+        "Complex"
+      ],
+      [
+        101,
+        "Highly Complex"
+      ]
+    ]
+  },
+  "factors": {
+    "data_dependency": {
+      "kind": "multiplier",
+      "value": 1.15,
+      "per_count": true,
+      "cap": 1.5,
+      "ask": "How many major data dependencies owned by another team gate screens or features?"
+    },
+    "contested_definitions": {
+      "kind": "multiplier",
+      "value": 1.2,
+      "per_count": false,
+      "ask": "Are three or more headline metric definitions still contested at kickoff?"
+    },
+    "no_test_gate": {
+      "kind": "multiplier",
+      "value": 1.15,
+      "per_count": false,
+      "ask": "Is there no automated test gate, so that UAT is the regression plan?"
+    },
+    "extra_ci_system": {
+      "kind": "multiplier",
+      "value": 1.1,
+      "per_count": true,
+      "ask": "How many CI systems beyond the first must be kept in parity?"
+    },
+    "extra_environment": {
+      "kind": "multiplier",
+      "value": 1.05,
+      "per_count": true,
+      "ask": "How many deployment environments beyond three are required?"
+    },
+    "monolithic_routes": {
+      "kind": "multiplier",
+      "value": 1.05,
+      "per_count": false,
+      "ask": "Does one route module hold most routes, or is a mock API kept in lockstep with the real one?"
+    },
+    "platform_change": {
+      "kind": "additive",
+      "low": 5,
+      "high": 8,
+      "per_count": true,
+      "ask": "How many mid-build platform tier or auth model changes are expected?"
+    },
+    "type_mapping_audit": {
+      "kind": "additive",
+      "low": 2,
+      "high": 4,
+      "per_count": false,
+      "ask": "Does the data driver return numerics or dates in a shape the app must convert everywhere?"
+    },
+    "large_ui_component": {
+      "kind": "additive",
+      "low": 1,
+      "high": 2,
+      "per_count": true,
+      "ask": "How many UI components with cyclomatic complexity over 50 must be changed?"
+    }
+  },
+  "anchor": {
+    "record_id": "ref-A",
+    "what": "One anonymized reference project. Effort was reconstructed from elapsed weeks and an assumed team size, not from timesheets, so it is an illustrative anchor and never counts as a calibration record.",
+    "scope_units": 314.75,
+    "mandays": 130,
+    "method": "reconstructed_from_artifacts",
+    "plan_slip": 1.7,
+    "factors": {
+      "data_dependency": 1,
+      "contested_definitions": 1,
+      "no_test_gate": 1,
+      "extra_ci_system": 1,
+      "extra_environment": 3,
+      "monolithic_routes": 1,
+      "platform_change": 2,
+      "type_mapping_audit": 1,
+      "large_ui_component": 4
+    }
+  },
+  "phase_parts": {
+    "discovery": 12,
+    "prototype": 14,
+    "data_platform": 28,
+    "feedback": 6,
+    "build": 34,
+    "cicd": 8,
+    "uat": 12,
+    "rework": 10,
+    "handover": 6
+  },
+  "tiers": {
+    "pad": 0.4,
+    "pad_extrapolated_add": 0.2,
+    "backtest_min_records": 3,
+    "size_band": [
+      0.5,
+      2.0
+    ],
+    "phase_split_min_mandays": 30,
+    "rework_reserve_without_test_gate": [
+      0.15,
+      0.25
+    ]
+  },
+  "comparison": {
+    "min_shared": 5,
+    "class_min_shared": 10,
+    "class_min_similarity": 0.5,
+    "class_min_scope_similarity": 0.5
+  },
+  "unit_sizes": {
+    "S": [
+      0.25,
+      0.5
+    ],
+    "M": [
+      1,
+      2
+    ],
+    "L": [
+      3,
+      5
+    ]
+  },
+  "record": {
+    "phases": [
+      "discovery",
+      "prototype",
+      "data_platform",
+      "build",
+      "feedback",
+      "uat",
+      "cicd",
+      "rework",
+      "handover"
+    ],
+    "methods": [
+      "timesheet",
+      "mixed",
+      "reconstructed_from_artifacts",
+      "estimated",
+      "not_recorded"
+    ],
+    "calibration_methods": [
+      "timesheet"
+    ],
+    "sources": [
+      "measured",
+      "counted_from_artifacts",
+      "estimated",
+      "stated"
+    ],
+    "evidence_types": [
+      "git_history",
+      "plan_doc",
+      "scope_doc",
+      "transcript",
+      "meeting_notes",
+      "prototype_repo",
+      "status_artifact",
+      "measured_metric",
+      "timesheet"
+    ],
+    "levels": [
+      "high",
+      "medium",
+      "low"
+    ],
+    "deferral_kinds": [
+      "not_live",
+      "live_but_narrower",
+      "out_of_scope",
+      "known_issues"
+    ],
+    "statuses": [
+      "delivered",
+      "in_flight"
+    ]
+  },
+  "measured_groups": [
+    "size",
+    "control_flow",
+    "architecture",
+    "scope",
+    "maintainability",
+    "data",
+    "platform",
+    "delivery",
+    "gates",
+    "bookkeeping"
+  ],
+  "metric_groups": {
+    "size": [
+      "total_sloc",
+      "production_sloc",
+      "test_sloc",
+      "markup_config_sloc",
+      "source_file_count",
+      "test_file_count",
+      "language_count",
+      "average_file_sloc",
+      "p95_file_sloc",
+      "max_file_sloc",
+      "large_file_count",
+      "large_file_pct",
+      "markup_config_sloc_share"
+    ],
+    "control_flow": [
+      "function_count",
+      "avg_cyclomatic",
+      "median_cyclomatic",
+      "p90_cyclomatic",
+      "p95_cyclomatic",
+      "max_cyclomatic",
+      "functions_cc_gt_10",
+      "functions_cc_gt_20",
+      "functions_cc_gt_50",
+      "function_pct_cc_gt_10",
+      "ui_components_cc_gt_50"
+    ],
+    "architecture": [
+      "module_count",
+      "import_edge_count",
+      "import_edges_per_module",
+      "p95_module_fanout",
+      "max_module_fanout",
+      "p95_module_fanin",
+      "max_module_fanin",
+      "circular_dependency_count",
+      "cycles_per_module",
+      "strongly_connected_component_count",
+      "largest_scc_size",
+      "largest_scc_pct",
+      "modules_in_cycles",
+      "route_module_concentration"
+    ],
+    "scope": [
+      "api_route_count",
+      "public_api_operation_count",
+      "ui_screen_or_page_count",
+      "cli_command_count",
+      "scheduled_job_count",
+      "event_consumer_count",
+      "domain_entity_count",
+      "db_table_or_collection_count",
+      "external_integration_count",
+      "datastore_count",
+      "deployment_component_count",
+      "config_key_count",
+      "permission_or_role_count",
+      "platform_target_count",
+      "scope_units"
+    ],
+    "maintainability": [
+      "duplication_pct",
+      "test_to_prod_sloc_ratio",
+      "test_gap_ratio",
+      "issue_marker_count",
+      "issue_marker_density_per_ksloc"
+    ],
+    "data": [
+      "migration_count",
+      "schema_namespace_count"
+    ],
+    "platform": [
+      "runtime_dependency_count",
+      "network_egress_endpoint_count",
+      "secret_reference_count",
+      "ci_system_count",
+      "deploy_pipeline_lines",
+      "env_specific_code_paths"
+    ],
+    "delivery": [
+      "commit_count",
+      "merge_commit_count",
+      "committer_identity_count",
+      "fix_commit_share",
+      "history_span_weeks",
+      "active_weeks",
+      "production_churn_lines"
+    ],
+    "gates": [
+      "automated_test_gate",
+      "lint_gate",
+      "typecheck_gate",
+      "coverage_config_present",
+      "e2e_test_file_count"
+    ],
+    "bookkeeping": [
+      "generated_file_count",
+      "skipped_large_file_count",
+      "control_flow_coverage",
+      "import_graph_coverage"
+    ],
+    "ui": [
+      "ui_nav_linked_pages",
+      "ui_kpi_tile_components",
+      "ui_kpi_instances",
+      "ui_chart_builders",
+      "ui_chart_types",
+      "ui_chart_libraries",
+      "ui_chart_map_rows",
+      "ui_table_components",
+      "ui_table_columns",
+      "ui_global_filters",
+      "ui_page_selectors",
+      "ui_drill_levels",
+      "ui_persona_variants",
+      "ui_overlay_components",
+      "ui_design_rebases",
+      "ui_primitive_files",
+      "ui_unused_template_files",
+      "ui_display_rules",
+      "ui_accessibility_standard"
+    ],
+    "data_drivers": [
+      "data_source_objects",
+      "data_serving_tables",
+      "data_stable_views",
+      "data_serving_columns",
+      "data_lineage_rows",
+      "data_largest_source_rows",
+      "data_gap_fed_surfaces",
+      "data_app_side_joins",
+      "data_snapshot_only_sources",
+      "data_freshness_tiers",
+      "data_source_lag_weeks",
+      "data_dedup_rules",
+      "data_geo_levels",
+      "data_business_units",
+      "data_products",
+      "data_mock_fixture_lines",
+      "data_environments_touched",
+      "data_blocked_queries",
+      "data_pending_promotions",
+      "data_open_gates",
+      "data_contract_change_events",
+      "data_type_mapping_sites",
+      "data_mock_real_dual_paths"
+    ],
+    "modelling": [
+      "mod_kpis",
+      "mod_app_side_calcs",
+      "mod_locked_calc_rules",
+      "mod_grains",
+      "mod_rolling_windows",
+      "mod_denominator_rules",
+      "mod_floors_caps",
+      "mod_forecast_modelling",
+      "mod_derived_metric_share",
+      "mod_format_rules"
+    ],
+    "governance": [
+      "gov_review_rounds",
+      "gov_findings_critical",
+      "gov_findings_high",
+      "gov_findings_medium",
+      "gov_findings_low",
+      "gov_decision_log_entries",
+      "gov_open_gap_items",
+      "gov_risk_register_items",
+      "gov_signoffs",
+      "gov_signoff_resets",
+      "gov_accepted_evidence_gaps",
+      "gov_verdict_changes",
+      "gov_claims_disproved",
+      "gov_lineage_gaps",
+      "gov_duplicated_schema_homes",
+      "gov_access_patterns",
+      "gov_privacy_questions"
+    ],
+    "ai": [
+      "ai_generated_surfaces",
+      "ai_text_live",
+      "ai_card_fields",
+      "ai_generation_jobs",
+      "ai_evaluation_gate",
+      "ai_per_page_summaries"
+    ],
+    "process": [
+      "prc_calendar_span_days",
+      "prc_active_days",
+      "prc_longest_idle_days",
+      "prc_team_roles",
+      "prc_cross_team_prs",
+      "prc_change_requests_after_signoff",
+      "prc_cosmetic_change_share",
+      "prc_deferred_items",
+      "prc_phase_docs",
+      "prc_training_artifacts",
+      "prc_scope_cuts",
+      "prc_feedback_rounds",
+      "prc_recurring_stakeholders",
+      "prc_open_metric_definitions",
+      "prc_requirement_count",
+      "prc_plan_slip_factor",
+      "prc_post_uat_rework_share",
+      "prc_uncommitted_work_weeks"
+    ],
+    "deployment": [
+      "dep_deploy_targets",
+      "dep_redeploys",
+      "dep_blocked_deploys",
+      "dep_auth_flows",
+      "dep_manual_deploy_steps",
+      "dep_deploy_disable_events",
+      "dep_managed_tier_changes",
+      "dep_handrolled_infra_lines"
+    ],
+    "uncertainty": [
+      "unc_synthetic_share",
+      "unc_unverified_claims",
+      "unc_evidence_gaps",
+      "unc_ownerless_questions",
+      "unc_design_still_iterating",
+      "unc_signed_scope",
+      "unc_cost_of_run_unknowns"
+    ]
+  }
+}

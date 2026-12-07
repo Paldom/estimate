@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "contract_version": "1",
+ "record_id": "ref-01-schema",
+ "parent_id": "ref-01",
+ "anonymized": true,
+ "status": "delivered",
+ "archetype": "serving-schema contract phase of an analytics dashboard: table definitions, metric definitions, sign-off",
+ "project_type": [
+  "app-serving-schema",
+  "sub-phase"
+ ],
+ "stack": [
+  "sql ddl valid on a lakehouse catalog and a managed postgres replica",
+  "snapshot full-refresh sync"
+ ],
+ "has_tests": false,
+ "metrics": {
+  "ui_screen_or_page_count": {
+   "value": 8,
+   "source": "counted_from_artifacts",
+   "rule": "app pages the schema serves"
+  },
+  "db_table_or_collection_count": {
+   "value": 18,
+   "source": "counted_from_artifacts",
+   "rule": "3 dimensions, 14 facts, 1 operational"
+  },
+  "data_serving_tables": {
+   "value": 18,
+   "source": "counted_from_artifacts"
+  },
+  "data_serving_columns": {
+   "value": 314,
+   "source": "counted_from_artifacts"
+  },
+  "data_source_objects": {
+   "value": 15,
+   "source": "estimated"
+  },
+  "data_business_units": {
+   "value": 4,
+   "source": "counted_from_artifacts",
+   "rule": "one structurally different"
+  },
+  "data_geo_levels": {
+   "value": 4,
+   "source": "counted_from_artifacts"
+  },
+  "mod_kpis": {
+   "value": 25,
+   "source": "counted_from_artifacts"
+  },
+  "mod_app_side_calcs": {
+   "value": 11,
+   "source": "counted_from_artifacts"
+  },
+  "mod_grains": {
+   "value": 5,
+   "source": "counted_from_artifacts",
+   "rule": "time grains"
+  },
+  "gov_review_rounds": {
+   "value": 4,
+   "source": "counted_from_artifacts"
+  },
+  "gov_open_gap_items": {
+   "value": 16,
+   "source": "counted_from_artifacts",
+   "rule": "at the end of the phase"
+  },
+  "gov_signoffs": {
+   "value": 15,
+   "source": "counted_from_artifacts",
+   "rule": "of 19 objects"
+  },
+  "gov_signoff_resets": {
+   "value": 4,
+   "source": "counted_from_artifacts",
+   "rule": "reopened by a table consolidation"
+  },
+  "gov_claims_disproved": {
+   "value": 7,
+   "source": "counted_from_artifacts",
+   "rule": "definition discrepancies found among 25 KPIs"
+  },
+  "ai_generated_surfaces": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "commit_count": {
+   "value": 22,
+   "source": "counted_from_artifacts",
+   "rule": "non-merge commits"
+  },
+  "committer_identity_count": {
+   "value": 3,
+   "source": "counted_from_artifacts"
+  },
+  "prc_cross_team_prs": {
+   "value": 8,
+   "source": "counted_from_artifacts"
+  },
+  "prc_calendar_span_days": {
+   "value": 12,
+   "source": "counted_from_artifacts"
+  },
+  "prc_active_days": {
+   "value": 9,
+   "source": "counted_from_artifacts"
+  }
+ },
+ "measurement": {
+  "tool": "git history and file counts",
+  "scope_reviewed": true
+ },
+ "timeline": [
+  {
+   "phase": "data_platform",
+   "week_start": "W1",
+   "week_end": "W2",
+   "key_events": "full first draft on day one, portability pass, page-by-page validation against live data, multi-division restructure, consolidation of split tables",
+   "evidence": [
+    "git_history"
+   ]
+  }
+ ],
+ "effort": {
+  "unit": "mandays",
+  "method": "reconstructed_from_artifacts",
+  "actuals_available": false,
+  "total_mandays": {
+   "p50": null,
+   "low": 12,
+   "high": 27
+  },
+  "phases": [],
+  "covers": "low is distinct author-days with commits; high assumes all three contributors full-time on every commit day. Reviews, validation queries and meetings leave no commits."
+ },
+ "factors": {
+  "contested_definitions": 1
+ },
+ "team": {
+  "build_fte_avg": null,
+  "roles": [
+   "lead architect",
+   "data architect"
+  ],
+  "client_recurring_participants": null
+ },
+ "plan": {
+  "planned_working_days": null,
+  "actual_working_days": 10
+ },
+ "drivers": {
+  "blew_up": [
+   {
+    "driver": "one division had a structurally different hierarchy: four split tables, later merged back, about two contributor-days of rework and four sign-offs reopened",
+    "phases": [
+     "data_platform"
+    ],
+    "evidence": "git history",
+    "estimated_cost_mandays": 2
+   },
+   {
+    "driver": "three competing sources of truth for metric definitions; each discrepancy needed a proof query on live data",
+    "phases": [
+     "data_platform"
+    ],
+    "evidence": "git history",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "tables for AI-generated content were redesigned three times before the renderer settled",
+    "phases": [
+     "data_platform"
+    ],
+    "evidence": "git history",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "sources still awaiting promotion left 16 items open and blocked sign-off",
+    "phases": [
+     "data_platform"
+    ],
+    "evidence": "git history",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "key strategy changed once for every table",
+    "phases": [
+     "data_platform"
+    ],
+    "evidence": "git history",
+    "estimated_cost_mandays": null
+   }
+  ],
+  "cheap": [
+   "an existing prototype with its own schema document",
+   "legacy dashboards whose SQL carried the business logic",
+   "one file per table, which let people work in parallel"
+  ]
+ },
+ "deferrals": {},
+ "confidence": {
+  "metrics": "high",
+  "effort": "low",
+  "reasons": [
+   "counts measured from version history",
+   "no hour-level time tracking"
+  ]
+ },
+ "caveats": [
+  "a component of ref-01, not an independent project",
+  "about 2.2 lines were written for every line that survived"
+ ]
+}

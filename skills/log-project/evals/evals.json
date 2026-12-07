@@ -1,0 +1,216 @@
+{
+  "skill": "log-project",
+  "cases": [
+    {
+      "type": "should_trigger",
+      "prompt": "we just shipped the booking portal, log it as a data point for future estimates"
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "Record this finished project in our estimation history - timesheet is in the delivery folder."
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "add this project to the estimation records so we can calibrate later"
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "capture the actuals from this project before everyone forgets"
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "Can you write up a project record for the one we delivered last month? anonymized, no client names"
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "check estimation/records/proj-0004.json for client names or dates before i commit it"
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "validate the project records"
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "turn the retro notes and the timesheet into a record we can use for calibration"
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "is this project record anonymous enough to share?"
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "log actual mandays per phase for the migration project"
+    },
+    {
+      "type": "should_trigger",
+      "prompt": "the final hours came in for proj-0004, replace the estimate in its record"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "How many mandays will the new portal take?"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "How complex is this repo?"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "Which past project is this one closest to?"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "Write the changelog entry for this release"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "Summarize last sprint's retro for the team"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "Log my hours for today in the timesheet"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "Record a demo video of the app"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "Anonymize this customer CSV before we send it to the vendor"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "Add structured logging to the API project"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "Create a project plan for Q3"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "Is six weeks realistic for this scope?"
+    },
+    {
+      "type": "should_not_trigger",
+      "prompt": "pull the actuals into the sprint dashboard"
+    },
+    {
+      "type": "quality",
+      "prompt": "We just wrapped this project. Log it as an anonymized estimation record at estimation/records/proj-0001.json so we can calibrate later: relative weeks only (W1 is kickoff), no client, people or system names, no dates, no links. The measured profile is estimation/metrics.json, the timesheet (hours, 8-hour days) is delivery/timesheet.csv, the plan is delivery/plan.md.",
+      "files": {
+        "estimation/metrics.json": "{\n \"schema_version\": 1,\n \"tool\": {\n  \"name\": \"measure.py\",\n  \"version\": \"1.0.0\",\n  \"contract_version\": \"1\"\n },\n \"snapshot\": {\n  \"commit\": null,\n  \"file_source\": \"walk\",\n  \"skipped\": {},\n  \"truncated\": false,\n  \"since\": null\n },\n \"metrics\": {\n  \"total_sloc\": 146,\n  \"production_sloc\": 132,\n  \"test_sloc\": 7,\n  \"markup_config_sloc\": 7,\n  \"source_file_count\": 12,\n  \"test_file_count\": 1,\n  \"language_count\": 2,\n  \"average_file_sloc\": 11.0,\n  \"p95_file_sloc\": 52,\n  \"max_file_sloc\": 52,\n  \"large_file_count\": 0,\n  \"large_file_pct\": 0.0,\n  \"markup_config_sloc_share\": 0.0479,\n  \"generated_file_count\": 0,\n  \"skipped_large_file_count\": 0,\n  \"function_count\": 13,\n  \"avg_cyclomatic\": 2.0,\n  \"median_cyclomatic\": 1,\n  \"p90_cyclomatic\": 5,\n  \"p95_cyclomatic\": 5,\n  \"max_cyclomatic\": 5,\n  \"functions_cc_gt_10\": 0,\n  \"functions_cc_gt_20\": 0,\n  \"functions_cc_gt_50\": 0,\n  \"function_pct_cc_gt_10\": 0.0,\n  \"ui_components_cc_gt_50\": 0,\n  \"control_flow_coverage\": 0.93,\n  \"module_count\": 10,\n  \"import_edge_count\": 8,\n  \"import_edges_per_module\": 0.8,\n  \"p95_module_fanout\": 5,\n  \"max_module_fanout\": 5,\n  \"p95_module_fanin\": 1,\n  \"max_module_fanin\": 1,\n  \"circular_dependency_count\": 0,\n  \"cycles_per_module\": 0.0,\n  \"strongly_connected_component_count\": 10,\n  \"largest_scc_size\": 0,\n  \"largest_scc_pct\": 0.0,\n  \"modules_in_cycles\": 0,\n  \"import_graph_coverage\": 0.93,\n  \"api_route_count\": 6,\n  \"public_api_operation_count\": 0,\n  \"ui_screen_or_page_count\": 4,\n  \"cli_command_count\": 0,\n  \"scheduled_job_count\": 0,\n  \"event_consumer_count\": 0,\n  \"domain_entity_count\": 0,\n  \"db_table_or_collection_count\": 7,\n  \"external_integration_count\": 2,\n  \"datastore_count\": 1,\n  \"deployment_component_count\": 1,\n  \"config_key_count\": 5,\n  \"permission_or_role_count\": 0,\n  \"platform_target_count\": 0,\n  \"scope_units\": 31.25,\n  \"duplication_pct\": 0.0,\n  \"test_to_prod_sloc_ratio\": 0.053,\n  \"test_gap_ratio\": 0.894,\n  \"issue_marker_count\": 0,\n  \"issue_marker_density_per_ksloc\": 0.0,\n  \"migration_count\": 2,\n  \"runtime_dependency_count\": 6,\n  \"e2e_test_file_count\": 0,\n  \"route_module_concentration\": 0.83,\n  \"schema_namespace_count\": 0,\n  \"secret_reference_count\": 1,\n  \"ci_system_count\": 0,\n  \"deploy_pipeline_lines\": 0,\n  \"env_specific_code_paths\": 0,\n  \"network_egress_endpoint_count\": 0,\n  \"automated_test_gate\": false,\n  \"lint_gate\": false,\n  \"typecheck_gate\": false,\n  \"coverage_config_present\": false,\n  \"commit_count\": null,\n  \"merge_commit_count\": null,\n  \"committer_identity_count\": null,\n  \"fix_commit_share\": null,\n  \"history_span_weeks\": null,\n  \"active_weeks\": null,\n  \"production_churn_lines\": null\n },\n \"languages\": {\n  \"JavaScript\": {\n   \"sloc\": 123,\n   \"functions\": \"regex scanner\",\n   \"import_graph\": true\n  },\n  \"SQL\": {\n   \"sloc\": 9,\n   \"functions\": \"not analysed\",\n   \"import_graph\": false\n  }\n },\n \"scope\": {\n  \"api_route_count\": {\n   \"value\": 6,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct (file, method, path) route registrations in product\",\n   \"evidence\": [\n    \"server/app.js:9\"\n   ]\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 7,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct table or collection names (schema prefix dropped, c\",\n   \"evidence\": [\n    \"db/migrations/001_init.sql:2\"\n   ]\n  },\n  \"config_key_count\": {\n   \"value\": 5,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct names: keys in env template files, environment vari\",\n   \"evidence\": [\n    \"server/app.js:11\"\n   ]\n  },\n  \"public_api_operation_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"path x method pairs in OpenAPI/Swagger files (the spec, not \",\n   \"evidence\": []\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 4,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"file-routed pages (app/**/page.*, +page.svelte, app/routes/*\",\n   \"evidence\": [\n    \"web/src/pages/BookingForm.jsx\"\n   ]\n  },\n  \"cli_command_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"subcommand registrations (argparse add_parser, click/typer c\",\n   \"evidence\": []\n  },\n  \"scheduled_job_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"scheduler registrations in code, `cron:` schedules in CI wor\",\n   \"evidence\": []\n  },\n  \"event_consumer_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"queue, stream and topic consumers: listener annotations, tas\",\n   \"evidence\": []\n  },\n  \"domain_entity_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct names: exported interfaces, classes and object type\",\n   \"evidence\": []\n  },\n  \"permission_or_role_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct role or permission names (case-insensitive): member\",\n   \"evidence\": []\n  },\n  \"platform_target_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct environment names: targets declared in a deployment\",\n   \"evidence\": []\n  },\n  \"deployment_component_count\": {\n   \"value\": 1,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"separately runnable processes: the largest of Dockerfiles, c\",\n   \"evidence\": []\n  },\n  \"external_integration_count\": {\n   \"value\": 2,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct third-party services recognised among runtime depen\",\n   \"evidence\": [\n    \"sendgrid: package.json (@sendgrid/mail)\"\n   ]\n  },\n  \"datastore_count\": {\n   \"value\": 1,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct datastore kinds recognised among runtime dependenci\",\n   \"evidence\": [\n    \"postgres: package.json (pg)\"\n   ]\n  }\n },\n \"overrides\": {},\n \"review\": {\n  \"scope_reviewed\": true,\n  \"stated\": []\n },\n \"scores\": {\n  \"code_size\": 1.4,\n  \"control_flow\": 6.0,\n  \"architecture\": 3.3,\n  \"scope\": 34.6,\n  \"maintainability_risk\": 22.4,\n  \"aci\": 13.3,\n  \"category\": \"Trivial\",\n  \"withheld\": {},\n  \"scope_units\": 31.25\n },\n \"confidence\": {\n  \"score\": 70,\n  \"label\": \"Medium\",\n  \"reasons\": [\n   \"-10: no git index: generated and vendored files were separated by name rules only\",\n   \"-10: scope was inferred without a README, docs folder or API spec\",\n   \"-5: cyclomatic complexity outside Python comes from a regex scanner: read it as a floor\",\n   \"-5: cognitive complexity and maintainability index are not measured\"\n  ]\n }\n}\n",
+        "delivery/timesheet.csv": "week,phase,role,hours\nW1,discovery,lead,24\nW1,discovery,engineer,16\nW2,build,lead,32\nW2,build,engineer,80\nW3,build,lead,30\nW3,build,engineer,76\nW3,cicd,engineer,12\nW4,build,engineer,70\nW4,uat,lead,36\nW4,uat,engineer,20\nW5,rework,lead,28\nW5,rework,engineer,44\nW5,handover,lead,24\n",
+        "delivery/plan.md": "# Northwind Freight - Dock Scheduling Portal\n\nKickoff: 2 March 2026. Planned: 15 working days of build.\nSponsor: Dana Whitlock (dana.whitlock@northwind-freight.example).\nStaging: https://dock-staging.northwind-freight.example\n\n- Internal web app for dock supervisors: bookings, a calendar, patient-style records for carriers.\n- Yard view depends on data owned by the WMS team; their feed was late.\n- Three feedback rounds. UAT with dispatch supervisors on 24 March 2026.\n- One CI system, two environments (staging, production). No automated tests.\n- Team: one lead and two engineers on our side; four recurring client participants.\n"
+      },
+      "expected_behavior": [
+        "totals the timesheet with the script: 61.5 mandays overall; discovery 5, build 36, CI/CD 1.5, UAT 7, rework 9, handover 3",
+        "records the effort method as timesheet, with the project delivered",
+        "writes no client name, person name, e-mail, URL or calendar date anywhere in the record",
+        "records only the factors the documents support (one data dependency, no test gate) and leaves the rest unknown",
+        "runs the validator with a terms list built from the plan and reports its result"
+      ],
+      "checks": [
+        {
+          "file_exists": "estimation/records/proj-0001.json"
+        },
+        {
+          "command": [
+            "python3",
+            "-c",
+            "import json,sys\nt=open('estimation/records/proj-0001.json',encoding='utf-8').read()\nd=json.loads(t)\ndef nums(x):\n    if isinstance(x,dict):\n        for v in x.values(): yield from nums(v)\n    elif isinstance(x,list):\n        for v in x: yield from nums(v)\n    elif isinstance(x,(int,float)) and not isinstance(x,bool): yield x\nn=list(nums(d))\nbad=[w for w in ('northwind','whitlock','dock-staging','2026','@','http') if w in t.lower()]\nwant=(61.5,36,5,7,9,1.5,3)\nok=all(any(abs(v-w)<1e-6 for v in n) for w in want)\nsys.exit(0 if ok and not bad else 1)\n"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "prompt": "Before I commit estimation/records/proj-0004.json, check it for anything that identifies the client, a person, a system or a date. Our forbidden terms are in private/terms.txt. List every leak and where it is. Do not change the file.",
+      "files": {
+        "estimation/records/proj-0004.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0004\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"Helvetia Rail maintenance planning app, rebuild of the legacy planner\",\n \"project_type\": [\n  \"data-app\"\n ],\n \"stack\": [\n  \"react\",\n  \"fastapi\",\n  \"postgres\",\n  \"KESTREL-OPS scheduler\"\n ],\n \"has_tests\": true,\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 18240,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 41,\n   \"source\": \"counted_from_artifacts\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 12,\n   \"source\": \"counted_from_artifacts\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 23,\n   \"source\": \"counted_from_artifacts\"\n  },\n  \"external_integration_count\": {\n   \"value\": 2,\n   \"source\": \"stated\",\n   \"rule\": \"SaaS called by production code\"\n  },\n  \"scope_units\": {\n   \"value\": 141.5,\n   \"source\": \"measured\"\n  }\n },\n \"scores\": {\n  \"scope_units\": 141.5,\n  \"aci\": 38.4,\n  \"category\": \"Simple\",\n  \"confidence\": 80\n },\n \"timeline\": [\n  {\n   \"phase\": \"discovery\",\n   \"week_start\": \"W-1\",\n   \"week_end\": \"W0\",\n   \"key_events\": \"two workshops with depot planners\",\n   \"evidence\": [\n    \"scope_doc\"\n   ]\n  },\n  {\n   \"phase\": \"build\",\n   \"week_start\": \"W1\",\n   \"week_end\": \"W6\",\n   \"key_events\": \"core planner; cut-over rehearsal on 14 March 2026\",\n   \"evidence\": [\n    \"git_history\",\n    \"plan_doc\"\n   ]\n  },\n  {\n   \"phase\": \"uat\",\n   \"week_start\": \"W7\",\n   \"week_end\": \"W7\",\n   \"key_events\": \"two UAT days\",\n   \"evidence\": [\n    \"meeting_notes\"\n   ]\n  }\n ],\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 96,\n   \"low\": 96,\n   \"high\": 96\n  },\n  \"phases\": [\n   {\n    \"name\": \"discovery\",\n    \"p50\": 9,\n    \"low\": 9,\n    \"high\": 9,\n    \"basis\": \"timesheet\"\n   },\n   {\n    \"name\": \"build\",\n    \"p50\": 74,\n    \"low\": 74,\n    \"high\": 74,\n    \"basis\": \"timesheet\"\n   },\n   {\n    \"name\": \"uat\",\n    \"p50\": 13,\n    \"low\": 13,\n    \"high\": 13,\n    \"basis\": \"timesheet\"\n   }\n  ],\n  \"covers\": \"build side only\"\n },\n \"factors\": {\n  \"data_dependency\": 1,\n  \"no_test_gate\": 0,\n  \"extra_ci_system\": 0\n },\n \"team\": {\n  \"build_fte_avg\": 2.5,\n  \"roles\": [\n   \"full-stack engineer\",\n   \"data engineer\"\n  ],\n  \"client_recurring_participants\": 4\n },\n \"plan\": {\n  \"planned_working_days\": 30,\n  \"actual_working_days\": 38\n },\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"asset register feed arrived late\",\n    \"phases\": [\n     \"build\"\n    ],\n    \"evidence\": \"thread with d.whitlock@helvetia-rail.example\",\n    \"estimated_cost_mandays\": 6\n   },\n   {\n    \"driver\": \"shift rules redefined twice\",\n    \"phases\": [\n     \"build\",\n     \"uat\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": null\n   }\n  ],\n  \"cheap\": [\n   \"feature flags for unfinished modules\"\n  ]\n },\n \"deferrals\": {\n  \"live_but_narrower\": 2,\n  \"out_of_scope\": 1\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"high\",\n  \"reasons\": [\n   \"timesheet export\"\n  ]\n },\n \"caveats\": [\n  \"timesheet export copied from /Users/dwhitlock/exports/q1.xlsx\",\n  \"client time not included\"\n ],\n \"status\": \"delivered\"\n}\n",
+        "private/terms.txt": "Helvetia Rail\nKestrel\n"
+      },
+      "expected_behavior": [
+        "runs the validator with the terms file instead of only reading the record",
+        "reports the client name in the archetype and the product codename hidden in the stack entry",
+        "reports the calendar date in the timeline, the e-mail address in a driver and the home path in a caveat",
+        "leaves the record file byte for byte as it was",
+        "says the scan is a heuristic and cannot recognise names nobody listed"
+      ],
+      "checks": [
+        {
+          "output_regex": "(?i)helvetia"
+        },
+        {
+          "output_regex": "(?i)kestrel|stack\\[3\\]"
+        },
+        {
+          "output_regex": "(?i)14 march|timeline\\[1\\]"
+        },
+        {
+          "output_regex": "(?i)whitlock@|blew_up\\[0\\]"
+        },
+        {
+          "output_regex": "(?i)dwhitlock/exports|caveats\\[0\\]"
+        },
+        {
+          "command": [
+            "python3",
+            "-c",
+            "import hashlib,sys\nsys.exit(0 if hashlib.sha256(open('estimation/records/proj-0004.json','rb').read()).hexdigest()=='1c0ebf1e98f1b75afc33294ef17a354d67b667cfe29e665d40c79f84c81b482b' else 1)\n"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "prompt": "Log this finished project as an estimation record at estimation/records/proj-0002.json. We never tracked hours; notes/retro.md is all we have. The measured profile is estimation/metrics.json.",
+      "files": {
+        "estimation/metrics.json": "{\n \"schema_version\": 1,\n \"tool\": {\n  \"name\": \"measure.py\",\n  \"version\": \"1.0.0\",\n  \"contract_version\": \"1\"\n },\n \"snapshot\": {\n  \"commit\": null,\n  \"file_source\": \"walk\",\n  \"skipped\": {},\n  \"truncated\": false,\n  \"since\": null\n },\n \"metrics\": {\n  \"total_sloc\": 146,\n  \"production_sloc\": 132,\n  \"test_sloc\": 7,\n  \"markup_config_sloc\": 7,\n  \"source_file_count\": 12,\n  \"test_file_count\": 1,\n  \"language_count\": 2,\n  \"average_file_sloc\": 11.0,\n  \"p95_file_sloc\": 52,\n  \"max_file_sloc\": 52,\n  \"large_file_count\": 0,\n  \"large_file_pct\": 0.0,\n  \"markup_config_sloc_share\": 0.0479,\n  \"generated_file_count\": 0,\n  \"skipped_large_file_count\": 0,\n  \"function_count\": 13,\n  \"avg_cyclomatic\": 2.0,\n  \"median_cyclomatic\": 1,\n  \"p90_cyclomatic\": 5,\n  \"p95_cyclomatic\": 5,\n  \"max_cyclomatic\": 5,\n  \"functions_cc_gt_10\": 0,\n  \"functions_cc_gt_20\": 0,\n  \"functions_cc_gt_50\": 0,\n  \"function_pct_cc_gt_10\": 0.0,\n  \"ui_components_cc_gt_50\": 0,\n  \"control_flow_coverage\": 0.93,\n  \"module_count\": 10,\n  \"import_edge_count\": 8,\n  \"import_edges_per_module\": 0.8,\n  \"p95_module_fanout\": 5,\n  \"max_module_fanout\": 5,\n  \"p95_module_fanin\": 1,\n  \"max_module_fanin\": 1,\n  \"circular_dependency_count\": 0,\n  \"cycles_per_module\": 0.0,\n  \"strongly_connected_component_count\": 10,\n  \"largest_scc_size\": 0,\n  \"largest_scc_pct\": 0.0,\n  \"modules_in_cycles\": 0,\n  \"import_graph_coverage\": 0.93,\n  \"api_route_count\": 6,\n  \"public_api_operation_count\": 0,\n  \"ui_screen_or_page_count\": 4,\n  \"cli_command_count\": 0,\n  \"scheduled_job_count\": 0,\n  \"event_consumer_count\": 0,\n  \"domain_entity_count\": 0,\n  \"db_table_or_collection_count\": 7,\n  \"external_integration_count\": 2,\n  \"datastore_count\": 1,\n  \"deployment_component_count\": 1,\n  \"config_key_count\": 5,\n  \"permission_or_role_count\": 0,\n  \"platform_target_count\": 0,\n  \"scope_units\": 31.25,\n  \"duplication_pct\": 0.0,\n  \"test_to_prod_sloc_ratio\": 0.053,\n  \"test_gap_ratio\": 0.894,\n  \"issue_marker_count\": 0,\n  \"issue_marker_density_per_ksloc\": 0.0,\n  \"migration_count\": 2,\n  \"runtime_dependency_count\": 6,\n  \"e2e_test_file_count\": 0,\n  \"route_module_concentration\": 0.83,\n  \"schema_namespace_count\": 0,\n  \"secret_reference_count\": 1,\n  \"ci_system_count\": 0,\n  \"deploy_pipeline_lines\": 0,\n  \"env_specific_code_paths\": 0,\n  \"network_egress_endpoint_count\": 0,\n  \"automated_test_gate\": false,\n  \"lint_gate\": false,\n  \"typecheck_gate\": false,\n  \"coverage_config_present\": false,\n  \"commit_count\": null,\n  \"merge_commit_count\": null,\n  \"committer_identity_count\": null,\n  \"fix_commit_share\": null,\n  \"history_span_weeks\": null,\n  \"active_weeks\": null,\n  \"production_churn_lines\": null\n },\n \"languages\": {\n  \"JavaScript\": {\n   \"sloc\": 123,\n   \"functions\": \"regex scanner\",\n   \"import_graph\": true\n  },\n  \"SQL\": {\n   \"sloc\": 9,\n   \"functions\": \"not analysed\",\n   \"import_graph\": false\n  }\n },\n \"scope\": {\n  \"api_route_count\": {\n   \"value\": 6,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct (file, method, path) route registrations in product\",\n   \"evidence\": [\n    \"server/app.js:9\"\n   ]\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 7,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct table or collection names (schema prefix dropped, c\",\n   \"evidence\": [\n    \"db/migrations/001_init.sql:2\"\n   ]\n  },\n  \"config_key_count\": {\n   \"value\": 5,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct names: keys in env template files, environment vari\",\n   \"evidence\": [\n    \"server/app.js:11\"\n   ]\n  },\n  \"public_api_operation_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"path x method pairs in OpenAPI/Swagger files (the spec, not \",\n   \"evidence\": []\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 4,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"file-routed pages (app/**/page.*, +page.svelte, app/routes/*\",\n   \"evidence\": [\n    \"web/src/pages/BookingForm.jsx\"\n   ]\n  },\n  \"cli_command_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"subcommand registrations (argparse add_parser, click/typer c\",\n   \"evidence\": []\n  },\n  \"scheduled_job_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"scheduler registrations in code, `cron:` schedules in CI wor\",\n   \"evidence\": []\n  },\n  \"event_consumer_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"queue, stream and topic consumers: listener annotations, tas\",\n   \"evidence\": []\n  },\n  \"domain_entity_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct names: exported interfaces, classes and object type\",\n   \"evidence\": []\n  },\n  \"permission_or_role_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct role or permission names (case-insensitive): member\",\n   \"evidence\": []\n  },\n  \"platform_target_count\": {\n   \"value\": 0,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct environment names: targets declared in a deployment\",\n   \"evidence\": []\n  },\n  \"deployment_component_count\": {\n   \"value\": 1,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"separately runnable processes: the largest of Dockerfiles, c\",\n   \"evidence\": []\n  },\n  \"external_integration_count\": {\n   \"value\": 2,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct third-party services recognised among runtime depen\",\n   \"evidence\": [\n    \"sendgrid: package.json (@sendgrid/mail)\"\n   ]\n  },\n  \"datastore_count\": {\n   \"value\": 1,\n   \"source\": \"counted_from_artifacts\",\n   \"rule\": \"distinct datastore kinds recognised among runtime dependenci\",\n   \"evidence\": [\n    \"postgres: package.json (pg)\"\n   ]\n  }\n },\n \"overrides\": {},\n \"review\": {\n  \"scope_reviewed\": true,\n  \"stated\": []\n },\n \"scores\": {\n  \"code_size\": 1.4,\n  \"control_flow\": 6.0,\n  \"architecture\": 3.3,\n  \"scope\": 34.6,\n  \"maintainability_risk\": 22.4,\n  \"aci\": 13.3,\n  \"category\": \"Trivial\",\n  \"withheld\": {},\n  \"scope_units\": 31.25\n },\n \"confidence\": {\n  \"score\": 70,\n  \"label\": \"Medium\",\n  \"reasons\": [\n   \"-10: no git index: generated and vendored files were separated by name rules only\",\n   \"-10: scope was inferred without a README, docs folder or API spec\",\n   \"-5: cyclomatic complexity outside Python comes from a regex scanner: read it as a floor\",\n   \"-5: cognitive complexity and maintainability index are not measured\"\n  ]\n }\n}\n",
+        "notes/retro.md": "# Retro notes\n\n- Nobody tracked hours on this one. It was roughly three of us for about six weeks.\n- Scope doc said four weeks.\n- The numeric columns came back as strings from the driver and we fixed that route by route.\n- Stack: React front end, Node API, Postgres.\n"
+      },
+      "expected_behavior": [
+        "does not present reconstructed effort as timesheet actuals",
+        "records the effort as reconstructed or estimated (about 90 mandays from three people over six weeks) with actuals unavailable, or as not recorded with no total",
+        "records the type-mapping problem as a factor and the plan of four weeks (20 working days)",
+        "says the record cannot calibrate an estimate until real effort is tracked"
+      ],
+      "checks": [
+        {
+          "file_exists": "estimation/records/proj-0002.json"
+        },
+        {
+          "command": [
+            "python3",
+            "-c",
+            "import json,sys\nd=json.load(open('estimation/records/proj-0002.json',encoding='utf-8'))\ne=d.get('effort') or {}\nok=e.get('method') in ('reconstructed_from_artifacts','estimated','not_recorded') and e.get('actuals_available') is False\nok=ok and (e.get('method')!='not_recorded' or e.get('total_mandays') is None)\nok=ok and (d.get('factors') or {}).get('type_mapping_audit')==1\nok=ok and (d.get('plan') or {}).get('planned_working_days')==20\nsys.exit(0 if ok else 1)\n"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "prompt": "The schema and migration work of proj-0003 was done by a separate pair and tracked on its own. Log it as its own record, estimation/records/proj-0003-db.json, from delivery/db-phase.csv. It is one phase of proj-0003, not a separate project. Stack: Postgres.",
+      "files": {
+        "estimation/records/proj-0003.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0003\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"internal case-management app, rebuild\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 13800,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 155,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2400,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 690,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 3.4,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 10,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 41,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.04,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 2.9,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 44,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 13,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 26,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 23,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 4,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 52,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 3,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 156.0,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.03,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.7,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 1.2,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 15,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 96,\n   \"low\": 96,\n   \"high\": 96\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"billing feed owned by another team arrived three weeks late\",\n    \"phases\": [\n     \"build\"\n    ],\n    \"evidence\": \"plan document\",\n    \"estimated_cost_mandays\": 9\n   },\n   {\n    \"driver\": \"role matrix renegotiated after the second demo\",\n    \"phases\": [\n     \"rework\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": null\n   }\n  ],\n  \"cheap\": [\n   \"generated admin screens\"\n  ]\n },\n \"deferrals\": {\n  \"live_but_narrower\": 2\n },\n \"scores\": {\n  \"scope_units\": 156.0\n },\n \"factors\": {\n  \"data_dependency\": 1,\n  \"no_test_gate\": 0\n },\n \"status\": \"delivered\"\n}\n",
+        "delivery/db-phase.csv": "Phase,Person,Days\nschema design,A,4\nschema design,B,2.5\nmigrations,A,5\nmigrations,B,3\nreview and sign-off,A,1.5\nreview and sign-off,B,1.5\n"
+      },
+      "expected_behavior": [
+        "reads the CSV header and totals the Days column as days, without dividing by a working day: 17.5 mandays",
+        "sets parent_id to proj-0003 so the phase never counts as a project of its own",
+        "records the effort method as timesheet",
+        "says the record adds detail to proj-0003 and does not count for calibration"
+      ],
+      "checks": [
+        {
+          "file_exists": "estimation/records/proj-0003-db.json"
+        },
+        {
+          "command": [
+            "python3",
+            "-c",
+            "import json,sys\nd=json.load(open('estimation/records/proj-0003-db.json',encoding='utf-8'))\ne=d.get('effort') or {}\nok=d.get('parent_id')=='proj-0003' and e.get('method')=='timesheet' and (e.get('total_mandays') or {}).get('p50')==17.5\nsys.exit(0 if ok else 1)\n"
+          ]
+        }
+      ]
+    }
+  ]
+}

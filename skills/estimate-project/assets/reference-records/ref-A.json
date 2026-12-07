@@ -1,0 +1,621 @@
+{
+ "schema_version": 1,
+ "contract_version": "1",
+ "record_id": "ref-A",
+ "parent_id": null,
+ "anonymized": true,
+ "status": "delivered",
+ "archetype": "enterprise operations-planning data app, prototype to pilot-ready build",
+ "project_type": [
+  "data-app",
+  "analytics",
+  "nl-to-sql-assistant"
+ ],
+ "stack": [
+  "react",
+  "typescript",
+  "node",
+  "single-process spa and api",
+  "managed lakehouse platform",
+  "managed postgres serving layer",
+  "nl-to-sql assistant as a managed service"
+ ],
+ "has_tests": false,
+ "metrics": {
+  "production_sloc": {
+   "value": 30286,
+   "source": "measured"
+  },
+  "test_sloc": {
+   "value": 0,
+   "source": "measured"
+  },
+  "source_file_count": {
+   "value": 160,
+   "source": "measured"
+  },
+  "test_file_count": {
+   "value": 0,
+   "source": "measured"
+  },
+  "average_file_sloc": {
+   "value": 189.29,
+   "source": "measured"
+  },
+  "p95_file_sloc": {
+   "value": 661,
+   "source": "measured"
+  },
+  "max_file_sloc": {
+   "value": 1674,
+   "source": "measured"
+  },
+  "large_file_count": {
+   "value": 16,
+   "source": "measured"
+  },
+  "large_file_pct": {
+   "value": 0.1,
+   "source": "measured"
+  },
+  "function_count": {
+   "value": 717,
+   "source": "measured"
+  },
+  "avg_cyclomatic": {
+   "value": 4.11,
+   "source": "measured"
+  },
+  "median_cyclomatic": {
+   "value": 1,
+   "source": "measured"
+  },
+  "p90_cyclomatic": {
+   "value": 7,
+   "source": "measured"
+  },
+  "p95_cyclomatic": {
+   "value": 12,
+   "source": "measured"
+  },
+  "max_cyclomatic": {
+   "value": 145,
+   "source": "measured"
+  },
+  "functions_cc_gt_10": {
+   "value": 42,
+   "source": "measured"
+  },
+  "functions_cc_gt_20": {
+   "value": 21,
+   "source": "measured"
+  },
+  "function_pct_cc_gt_10": {
+   "value": 0.0586,
+   "source": "measured"
+  },
+  "module_count": {
+   "value": 160,
+   "source": "measured"
+  },
+  "import_edge_count": {
+   "value": 341,
+   "source": "measured"
+  },
+  "import_edges_per_module": {
+   "value": 2.13,
+   "source": "measured"
+  },
+  "p95_module_fanout": {
+   "value": 9,
+   "source": "measured"
+  },
+  "max_module_fanout": {
+   "value": 29,
+   "source": "measured"
+  },
+  "p95_module_fanin": {
+   "value": 8,
+   "source": "measured"
+  },
+  "max_module_fanin": {
+   "value": 43,
+   "source": "measured"
+  },
+  "circular_dependency_count": {
+   "value": 0,
+   "source": "measured"
+  },
+  "cycles_per_module": {
+   "value": 0.0,
+   "source": "measured"
+  },
+  "largest_scc_size": {
+   "value": 0,
+   "source": "measured"
+  },
+  "largest_scc_pct": {
+   "value": 0.0,
+   "source": "measured"
+  },
+  "duplication_pct": {
+   "value": 0.0103,
+   "source": "measured"
+  },
+  "test_to_prod_sloc_ratio": {
+   "value": 0.0,
+   "source": "measured"
+  },
+  "test_gap_ratio": {
+   "value": 1.0,
+   "source": "measured"
+  },
+  "issue_marker_count": {
+   "value": 2,
+   "source": "measured"
+  },
+  "issue_marker_density_per_ksloc": {
+   "value": 0.066,
+   "source": "measured"
+  },
+  "scope_units": {
+   "value": 314.75,
+   "source": "measured"
+  },
+  "commit_count": {
+   "value": 143,
+   "source": "measured"
+  },
+  "merge_commit_count": {
+   "value": 19,
+   "source": "measured"
+  },
+  "committer_identity_count": {
+   "value": 4,
+   "source": "measured"
+  },
+  "history_span_weeks": {
+   "value": 6,
+   "source": "measured"
+  },
+  "active_weeks": {
+   "value": 6,
+   "source": "measured"
+  },
+  "production_churn_lines": {
+   "value": 53648,
+   "source": "measured"
+  },
+  "automated_test_gate": {
+   "value": false,
+   "source": "measured"
+  },
+  "language_count": {
+   "value": 4,
+   "source": "stated",
+   "rule": "TS, TSX, Python and JS counted separately by the original analyzer"
+  },
+  "api_route_count": {
+   "value": 73,
+   "source": "counted_from_artifacts",
+   "rule": "route registrations in code; one duplicate counted once"
+  },
+  "public_api_operation_count": {
+   "value": 60,
+   "source": "counted_from_artifacts",
+   "rule": "operations in the API spec"
+  },
+  "ui_screen_or_page_count": {
+   "value": 14,
+   "source": "counted_from_artifacts",
+   "rule": "routable pages"
+  },
+  "cli_command_count": {
+   "value": 10,
+   "source": "counted_from_artifacts"
+  },
+  "scheduled_job_count": {
+   "value": 0,
+   "source": "counted_from_artifacts"
+  },
+  "event_consumer_count": {
+   "value": 0,
+   "source": "counted_from_artifacts"
+  },
+  "domain_entity_count": {
+   "value": 44,
+   "source": "counted_from_artifacts",
+   "rule": "domain types, enums excluded"
+  },
+  "db_table_or_collection_count": {
+   "value": 42,
+   "source": "counted_from_artifacts",
+   "rule": "tables across three schemas: 24 synced, 7 gap, 11 app-managed"
+  },
+  "external_integration_count": {
+   "value": 3,
+   "source": "counted_from_artifacts",
+   "rule": "ranges from 2 to 4 depending on the rule"
+  },
+  "datastore_count": {
+   "value": 1,
+   "source": "counted_from_artifacts",
+   "rule": "three schemas in one database"
+  },
+  "deployment_component_count": {
+   "value": 1,
+   "source": "counted_from_artifacts",
+   "rule": "single-page app and API served by one process"
+  },
+  "config_key_count": {
+   "value": 147,
+   "source": "counted_from_artifacts",
+   "rule": "distinct dotted keys across manifests and env files"
+  },
+  "permission_or_role_count": {
+   "value": 7,
+   "source": "counted_from_artifacts",
+   "rule": "ranges from 5 to 9 depending on the rule"
+  },
+  "platform_target_count": {
+   "value": 6,
+   "source": "counted_from_artifacts",
+   "rule": "deployment bundle targets"
+  },
+  "fix_commit_share": {
+   "value": 0.29,
+   "source": "counted_from_artifacts",
+   "rule": "36 fix commits of 124 non-merge commits"
+  },
+  "ci_system_count": {
+   "value": 2,
+   "source": "counted_from_artifacts"
+  },
+  "migration_count": {
+   "value": 5,
+   "source": "counted_from_artifacts"
+  },
+  "schema_namespace_count": {
+   "value": 3,
+   "source": "counted_from_artifacts"
+  },
+  "route_module_concentration": {
+   "value": 1.0,
+   "source": "counted_from_artifacts",
+   "rule": "every route in one module"
+  },
+  "ui_components_cc_gt_50": {
+   "value": 4,
+   "source": "counted_from_artifacts",
+   "rule": "view components at CC 91 to 145"
+  },
+  "prc_feedback_rounds": {
+   "value": 4,
+   "source": "counted_from_artifacts"
+  },
+  "prc_recurring_stakeholders": {
+   "value": 5,
+   "source": "counted_from_artifacts"
+  },
+  "prc_plan_slip_factor": {
+   "value": 1.7,
+   "source": "counted_from_artifacts",
+   "rule": "about 35 build days against 21 planned"
+  },
+  "prc_post_uat_rework_share": {
+   "value": 0.17,
+   "source": "estimated"
+  },
+  "prc_uncommitted_work_weeks": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "data_open_gates": {
+   "value": 3,
+   "source": "counted_from_artifacts",
+   "rule": "items still blocked on another team at the end"
+  },
+  "data_mock_real_dual_paths": {
+   "value": 60,
+   "source": "counted_from_artifacts",
+   "rule": "operations kept in both a mock and a real form"
+  },
+  "dep_managed_tier_changes": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "dep_auth_flows": {
+   "value": 3,
+   "source": "estimated"
+  }
+ },
+ "scores": {
+  "scope_units": 314.75,
+  "aci": 44.1,
+  "category": "Moderate",
+  "confidence": 70
+ },
+ "measurement": {
+  "tool": "custom regex and import-graph analyzers",
+  "scope_reviewed": true
+ },
+ "timeline": [
+  {
+   "phase": "discovery",
+   "week_start": "W-2",
+   "week_end": "W0",
+   "key_events": "solution design workshop, environment ramp-up, scope locked with six screens validated",
+   "evidence": [
+    "scope_doc",
+    "status_artifact"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "week_start": "W1",
+   "week_end": "W2",
+   "key_events": "two prototype generations on mock data, first demo",
+   "evidence": [
+    "prototype_repo",
+    "git_history"
+   ]
+  },
+  {
+   "phase": "data_platform",
+   "week_start": "W3",
+   "week_end": "W4",
+   "key_events": "platform tier migration, hand-rolled auth replaced, mock-to-real swap, numeric cast sweep",
+   "evidence": [
+    "git_history",
+    "meeting_notes"
+   ]
+  },
+  {
+   "phase": "build",
+   "week_start": "W2",
+   "week_end": "W5",
+   "key_events": "core planner views, assistant integration, second demo",
+   "evidence": [
+    "git_history"
+   ]
+  },
+  {
+   "phase": "cicd",
+   "week_start": "W3",
+   "week_end": "W5",
+   "key_events": "six targets, second CI system added to mirror the first",
+   "evidence": [
+    "git_history"
+   ]
+  },
+  {
+   "phase": "uat",
+   "week_start": "W5",
+   "week_end": "W5",
+   "key_events": "UAT day and on-site days; fixes made outside version control",
+   "evidence": [
+    "transcript",
+    "git_history"
+   ]
+  },
+  {
+   "phase": "rework",
+   "week_start": "W6",
+   "week_end": "W7",
+   "key_events": "navigation simplified, headline metrics redefined, new workflow feature partly done",
+   "evidence": [
+    "git_history",
+    "plan_doc"
+   ]
+  },
+  {
+   "phase": "handover",
+   "week_start": "W6",
+   "week_end": "W8",
+   "key_events": "handover documentation and known-debt list",
+   "evidence": [
+    "plan_doc"
+   ]
+  }
+ ],
+ "effort": {
+  "unit": "mandays",
+  "method": "reconstructed_from_artifacts",
+  "actuals_available": false,
+  "total_mandays": {
+   "p50": 130,
+   "low": 89,
+   "high": 187
+  },
+  "phases": [
+   {
+    "name": "discovery and solution design",
+    "p50": 12,
+    "low": 8,
+    "high": 16,
+    "basis": "workshops and data reviews"
+   },
+   {
+    "name": "prototyping with mock data",
+    "p50": 14,
+    "low": 10,
+    "high": 20,
+    "basis": "two scaffolds"
+   },
+   {
+    "name": "data platform and serving layer",
+    "p50": 28,
+    "low": 20,
+    "high": 40,
+    "basis": "migrations, mock-to-real commits, tier migration, auth rewrite"
+   },
+   {
+    "name": "feedback round handling",
+    "p50": 6,
+    "low": 4,
+    "high": 10,
+    "basis": "feedback note sets"
+   },
+   {
+    "name": "core UI and feature build",
+    "p50": 22,
+    "low": 16,
+    "high": 30,
+    "basis": "bulk of the commits, 14 pages"
+   },
+   {
+    "name": "CI/CD and multi-target deploy",
+    "p50": 8,
+    "low": 5,
+    "high": 12,
+    "basis": "two pipelines, six targets"
+   },
+   {
+    "name": "UAT and on-site fix wave",
+    "p50": 12,
+    "low": 8,
+    "high": 18,
+    "basis": "UAT and on-site days"
+   },
+   {
+    "name": "post-UAT UI rework",
+    "p50": 10,
+    "low": 6,
+    "high": 15,
+    "basis": "navigation and metric redefinitions"
+   },
+   {
+    "name": "new workflow feature and assistant UX",
+    "p50": 12,
+    "low": 8,
+    "high": 18,
+    "basis": "largest open build at the end"
+   },
+   {
+    "name": "handover and documentation",
+    "p50": 6,
+    "low": 4,
+    "high": 8,
+    "basis": "handover plan and docs"
+   }
+  ],
+  "covers": "build side only; client time excluded. Total derived from elapsed weeks and an assumed average team size, split by artifact evidence. No timesheets existed."
+ },
+ "factors": {
+  "data_dependency": 1,
+  "contested_definitions": 1,
+  "no_test_gate": 1,
+  "extra_ci_system": 1,
+  "extra_environment": 3,
+  "monolithic_routes": 1,
+  "platform_change": 2,
+  "type_mapping_audit": 1,
+  "large_ui_component": 4
+ },
+ "team": {
+  "build_fte_avg": 3.4,
+  "roles": [
+   "full-stack engineer",
+   "data and infrastructure engineer",
+   "design and product support"
+  ],
+  "client_recurring_participants": 5
+ },
+ "plan": {
+  "planned_working_days": 21,
+  "actual_working_days": 35
+ },
+ "drivers": {
+  "blew_up": [
+   {
+    "driver": "headline metric definitions changed across feedback rounds, so the same screens were rebuilt",
+    "phases": [
+     "feedback",
+     "rework"
+    ],
+    "evidence": "meeting notes and commits",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "switch from mock to real data with a second data owner; three items stayed blocked to the end",
+    "phases": [
+     "data_platform"
+    ],
+    "evidence": "commit history and plan document",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "driver returned numerics as strings and shifted dates; fixed route by route before a sweep",
+    "phases": [
+     "data_platform"
+    ],
+    "evidence": "commit history",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "platform tier migration and auth rewrite in the middle of the build",
+    "phases": [
+     "data_platform"
+    ],
+    "evidence": "commit history and standup notes",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "a second CI pipeline kept in parity with the first",
+    "phases": [
+     "cicd"
+    ],
+    "evidence": "commit history",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "no automated tests, so UAT and manual checks carried regression",
+    "phases": [
+     "uat",
+     "rework"
+    ],
+    "evidence": "measured metric",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "all routes in one module and a mock API kept in lockstep with the real one",
+    "phases": [
+     "data_platform",
+     "build"
+    ],
+    "evidence": "measured metric",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "handover week added late, compressing the final build window",
+    "phases": [
+     "handover"
+    ],
+    "evidence": "plan document",
+    "estimated_cost_mandays": null
+   }
+  ],
+  "cheap": [
+   "one process serving both the single-page app and the API",
+   "feature flags to hide unfinished modules",
+   "mock mode that kept the UI usable while data landed",
+   "config-driven table names per environment",
+   "data dictionary generated from code"
+  ]
+ },
+ "deferrals": {},
+ "confidence": {
+  "metrics": "medium",
+  "effort": "low",
+  "reasons": [
+   "cyclomatic complexity from a regex analyzer",
+   "effort reconstructed, not measured",
+   "scope counts shift by a few with the counting rule"
+  ]
+ },
+ "caveats": [
+  "one project; its rate of mandays per scope unit is a single point, not a model",
+  "about 2,200 lines of first-party SQL, CSS, shell and YAML were left out of production size by the original analyzer",
+  "one UAT week of fixes happened outside version control, so commit counts undercount it"
+ ]
+}

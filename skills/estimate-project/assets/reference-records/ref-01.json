@@ -1,0 +1,552 @@
+{
+ "schema_version": 1,
+ "contract_version": "1",
+ "record_id": "ref-01",
+ "parent_id": null,
+ "anonymized": true,
+ "status": "delivered",
+ "archetype": "field-sales analytics dashboard with a serving schema, field-level lineage and an AI summary",
+ "project_type": [
+  "dashboard",
+  "app-serving-schema",
+  "field-level-lineage",
+  "ai-summary"
+ ],
+ "stack": [
+  "react",
+  "typescript",
+  "file-routed web framework",
+  "two charting libraries",
+  "managed lakehouse platform",
+  "data catalog",
+  "synced postgres serving tables"
+ ],
+ "has_tests": true,
+ "metrics": {
+  "api_route_count": {
+   "value": 0,
+   "source": "counted_from_artifacts",
+   "rule": "data is read through the serving layer, not app routes"
+  },
+  "ui_screen_or_page_count": {
+   "value": 14,
+   "source": "counted_from_artifacts",
+   "rule": "routed pages including the root"
+  },
+  "db_table_or_collection_count": {
+   "value": 22,
+   "source": "counted_from_artifacts",
+   "rule": "serving tables"
+  },
+  "ui_nav_linked_pages": {
+   "value": 8,
+   "source": "counted_from_artifacts"
+  },
+  "ui_kpi_tile_components": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "ui_chart_builders": {
+   "value": 59,
+   "source": "counted_from_artifacts"
+  },
+  "ui_chart_types": {
+   "value": 7,
+   "source": "counted_from_artifacts"
+  },
+  "ui_chart_libraries": {
+   "value": 2,
+   "source": "counted_from_artifacts"
+  },
+  "ui_chart_map_rows": {
+   "value": 34,
+   "source": "counted_from_artifacts"
+  },
+  "ui_table_components": {
+   "value": 11,
+   "source": "counted_from_artifacts"
+  },
+  "ui_global_filters": {
+   "value": 6,
+   "source": "counted_from_artifacts"
+  },
+  "ui_drill_levels": {
+   "value": 4,
+   "source": "stated",
+   "rule": "hierarchy document"
+  },
+  "ui_persona_variants": {
+   "value": 4,
+   "source": "counted_from_artifacts"
+  },
+  "ui_design_rebases": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "ui_primitive_files": {
+   "value": 64,
+   "source": "counted_from_artifacts"
+  },
+  "ui_unused_template_files": {
+   "value": 34,
+   "source": "estimated"
+  },
+  "data_source_objects": {
+   "value": 20,
+   "source": "counted_from_artifacts"
+  },
+  "data_serving_tables": {
+   "value": 22,
+   "source": "counted_from_artifacts"
+  },
+  "data_stable_views": {
+   "value": 22,
+   "source": "counted_from_artifacts"
+  },
+  "data_serving_columns": {
+   "value": 386,
+   "source": "counted_from_artifacts"
+  },
+  "data_lineage_rows": {
+   "value": 386,
+   "source": "counted_from_artifacts"
+  },
+  "data_largest_source_rows": {
+   "value": 162000000,
+   "source": "stated",
+   "rule": "validation document"
+  },
+  "data_gap_fed_surfaces": {
+   "value": 3,
+   "source": "counted_from_artifacts"
+  },
+  "data_snapshot_only_sources": {
+   "value": 7,
+   "source": "counted_from_artifacts",
+   "rule": "of 8 sources checked"
+  },
+  "data_freshness_tiers": {
+   "value": 3,
+   "source": "stated",
+   "rule": "weekly, lagged by weeks, quarterly manual"
+  },
+  "data_dedup_rules": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "data_geo_levels": {
+   "value": 4,
+   "source": "stated",
+   "rule": "scope document"
+  },
+  "data_business_units": {
+   "value": 4,
+   "source": "counted_from_artifacts"
+  },
+  "data_products": {
+   "value": 8,
+   "source": "counted_from_artifacts"
+  },
+  "data_mock_fixture_lines": {
+   "value": 55000,
+   "source": "estimated"
+  },
+  "data_environments_touched": {
+   "value": 2,
+   "source": "counted_from_artifacts"
+  },
+  "data_blocked_queries": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "data_pending_promotions": {
+   "value": 2,
+   "source": "counted_from_artifacts"
+  },
+  "mod_kpis": {
+   "value": 69,
+   "source": "stated",
+   "rule": "validation document"
+  },
+  "mod_app_side_calcs": {
+   "value": 24,
+   "source": "counted_from_artifacts"
+  },
+  "mod_locked_calc_rules": {
+   "value": 5,
+   "source": "counted_from_artifacts"
+  },
+  "mod_grains": {
+   "value": 4,
+   "source": "counted_from_artifacts"
+  },
+  "mod_rolling_windows": {
+   "value": 3,
+   "source": "counted_from_artifacts"
+  },
+  "mod_floors_caps": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "mod_forecast_modelling": {
+   "value": true,
+   "source": "counted_from_artifacts",
+   "rule": "present but fed by a gap"
+  },
+  "gov_review_rounds": {
+   "value": 3,
+   "source": "counted_from_artifacts"
+  },
+  "gov_findings_critical": {
+   "value": 13,
+   "source": "counted_from_artifacts"
+  },
+  "gov_findings_high": {
+   "value": 13,
+   "source": "counted_from_artifacts"
+  },
+  "gov_findings_medium": {
+   "value": 8,
+   "source": "counted_from_artifacts"
+  },
+  "gov_findings_low": {
+   "value": 13,
+   "source": "counted_from_artifacts"
+  },
+  "gov_decision_log_entries": {
+   "value": 10,
+   "source": "counted_from_artifacts"
+  },
+  "gov_open_gap_items": {
+   "value": 12,
+   "source": "counted_from_artifacts",
+   "rule": "at the start; 11 still open at the end"
+  },
+  "gov_risk_register_items": {
+   "value": 11,
+   "source": "counted_from_artifacts"
+  },
+  "gov_signoffs": {
+   "value": 6,
+   "source": "counted_from_artifacts"
+  },
+  "gov_signoff_resets": {
+   "value": 2,
+   "source": "counted_from_artifacts"
+  },
+  "gov_accepted_evidence_gaps": {
+   "value": 10,
+   "source": "counted_from_artifacts"
+  },
+  "gov_verdict_changes": {
+   "value": 2,
+   "source": "counted_from_artifacts"
+  },
+  "gov_claims_disproved": {
+   "value": 3,
+   "source": "counted_from_artifacts"
+  },
+  "gov_duplicated_schema_homes": {
+   "value": 2,
+   "source": "counted_from_artifacts"
+  },
+  "gov_access_patterns": {
+   "value": 28,
+   "source": "counted_from_artifacts"
+  },
+  "gov_privacy_questions": {
+   "value": 2,
+   "source": "counted_from_artifacts"
+  },
+  "ai_generated_surfaces": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "ai_text_live": {
+   "value": false,
+   "source": "counted_from_artifacts",
+   "rule": "text was pre-written; generation deferred"
+  },
+  "ai_card_fields": {
+   "value": 9,
+   "source": "counted_from_artifacts"
+  },
+  "ai_generation_jobs": {
+   "value": 0,
+   "source": "counted_from_artifacts"
+  },
+  "ai_evaluation_gate": {
+   "value": false,
+   "source": "counted_from_artifacts"
+  },
+  "ai_per_page_summaries": {
+   "value": 0,
+   "source": "counted_from_artifacts"
+  },
+  "prc_calendar_span_days": {
+   "value": 55,
+   "source": "counted_from_artifacts"
+  },
+  "prc_active_days": {
+   "value": 23,
+   "source": "counted_from_artifacts"
+  },
+  "prc_longest_idle_days": {
+   "value": 16,
+   "source": "counted_from_artifacts"
+  },
+  "prc_team_roles": {
+   "value": 4,
+   "source": "estimated"
+  },
+  "prc_cross_team_prs": {
+   "value": 6,
+   "source": "counted_from_artifacts"
+  },
+  "prc_change_requests_after_signoff": {
+   "value": 120,
+   "source": "stated",
+   "rule": "stakeholder count across 9 pages"
+  },
+  "prc_cosmetic_change_share": {
+   "value": 0.01,
+   "source": "stated",
+   "rule": "one request of about 120 was cosmetic"
+  },
+  "prc_deferred_items": {
+   "value": 18,
+   "source": "counted_from_artifacts"
+  },
+  "prc_phase_docs": {
+   "value": 6,
+   "source": "counted_from_artifacts"
+  },
+  "prc_training_artifacts": {
+   "value": 8,
+   "source": "counted_from_artifacts",
+   "rule": "five tutorial modules, two walkthrough videos, one screencast"
+  },
+  "prc_scope_cuts": {
+   "value": 3,
+   "source": "counted_from_artifacts",
+   "rule": "whole areas removed from navigation"
+  },
+  "dep_deploy_targets": {
+   "value": 3,
+   "source": "counted_from_artifacts"
+  },
+  "dep_redeploys": {
+   "value": 3,
+   "source": "counted_from_artifacts"
+  },
+  "dep_blocked_deploys": {
+   "value": 1,
+   "source": "counted_from_artifacts"
+  },
+  "unc_synthetic_share": {
+   "value": 0.59,
+   "source": "estimated",
+   "rule": "23 of 39 library modules touch mock or generated data, by keyword"
+  },
+  "unc_evidence_gaps": {
+   "value": 10,
+   "source": "counted_from_artifacts"
+  },
+  "unc_ownerless_questions": {
+   "value": 0,
+   "source": "counted_from_artifacts"
+  },
+  "unc_design_still_iterating": {
+   "value": true,
+   "source": "stated",
+   "rule": "stakeholder statement"
+  },
+  "unc_signed_scope": {
+   "value": false,
+   "source": "stated",
+   "rule": "stakeholder statement"
+  }
+ },
+ "measurement": {
+  "tool": "file counts, document counts and keyword searches",
+  "scope_reviewed": true
+ },
+ "timeline": [
+  {
+   "phase": "prototype",
+   "week_start": "W1",
+   "week_end": "W1",
+   "key_events": "app skeleton, routes and fixtures imported",
+   "evidence": [
+    "status_artifact"
+   ]
+  },
+  {
+   "phase": "data_platform",
+   "week_start": "W2",
+   "week_end": "W3",
+   "key_events": "spec drafting, first schema and lineage drafts",
+   "evidence": [
+    "plan_doc"
+   ]
+  },
+  {
+   "phase": "build",
+   "week_start": "W3",
+   "week_end": "W3",
+   "key_events": "broad app, schema and lineage build-out",
+   "evidence": [
+    "status_artifact"
+   ]
+  },
+  {
+   "phase": "feedback",
+   "week_start": "W3",
+   "week_end": "W4",
+   "key_events": "validation against the live catalog, locked calculation rules, first sign-offs",
+   "evidence": [
+    "plan_doc",
+    "meeting_notes"
+   ]
+  },
+  {
+   "phase": "rework",
+   "week_start": "W4",
+   "week_end": "W4",
+   "key_events": "UI rebased onto a new design drop, schema finalized, deploy blocked by expired auth",
+   "evidence": [
+    "status_artifact"
+   ]
+  },
+  {
+   "phase": "handover",
+   "week_start": "W4",
+   "week_end": "W8",
+   "key_events": "schema reviews and merges, redeploys, tutorial package and walkthrough videos, close-out report",
+   "evidence": [
+    "plan_doc",
+    "status_artifact"
+   ]
+  }
+ ],
+ "effort": {
+  "unit": "mandays",
+  "method": "not_recorded",
+  "actuals_available": false,
+  "total_mandays": null,
+  "phases": [],
+  "covers": "no hours or days were recorded; 23 active days over 55 calendar days is activity, not effort"
+ },
+ "factors": {
+  "data_dependency": 2,
+  "contested_definitions": 1
+ },
+ "team": {
+  "build_fte_avg": 2,
+  "roles": [
+   "builder",
+   "data-engineering counterpart",
+   "product owner"
+  ],
+  "client_recurring_participants": null
+ },
+ "plan": {
+  "planned_working_days": null,
+  "actual_working_days": null
+ },
+ "drivers": {
+  "blew_up": [
+   {
+    "driver": "validation against the live catalog changed contracts: each critical finding forced a schema change, a doc update in two places and often a new sign-off",
+    "phases": [
+     "feedback"
+    ],
+    "evidence": "validation document",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "two lineage registries kept in step by hand across 386 column rows",
+    "phases": [
+     "build",
+     "feedback"
+    ],
+    "evidence": "plan document",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "design rebase onto a new drop reached data scope, geography and tests, not only UI",
+    "phases": [
+     "rework"
+    ],
+    "evidence": "status artifact",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "every KPI and chart had to scale at each drill level; three pages froze at the wrong level",
+    "phases": [
+     "build"
+    ],
+    "evidence": "plan document",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "review and merge cycles on a schema repository owned by another team",
+    "phases": [
+     "handover"
+    ],
+    "evidence": "plan document",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "labels and graceful degradation for gap-fed and lagged data on every affected view",
+    "phases": [
+     "build"
+    ],
+    "evidence": "plan document",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "training and walkthrough material took several active days and was not in the plan",
+    "phases": [
+     "handover"
+    ],
+    "evidence": "status artifact",
+    "estimated_cost_mandays": null
+   },
+   {
+    "driver": "a ready build waited on an interactive re-login; discovery queries were refused on one catalog",
+    "phases": [
+     "rework"
+    ],
+    "evidence": "status artifact",
+    "estimated_cost_mandays": null
+   }
+  ],
+  "cheap": [
+   "vendored UI primitives",
+   "design tokens and generic layout",
+   "stable views over physical tables",
+   "a display-only seam for renamed labels"
+  ]
+ },
+ "deferrals": {
+  "not_live": 4,
+  "live_but_narrower": 6,
+  "out_of_scope": 4,
+  "known_issues": 4
+ },
+ "confidence": {
+  "metrics": "medium",
+  "effort": "low",
+  "reasons": [
+   "no effort recorded",
+   "several counts are keyword matches or stakeholder statements",
+   "timeline rebuilt from file times and an activity log"
+  ]
+ },
+ "caveats": [
+  "not a version-controlled project at the time; the timeline is reconstructed",
+  "about 25,500 lines of domain code by a plain line count, which is not the production SLOC of this contract",
+  "about 120 change requests arrived after sign-off, nearly all needing new rules or new feeds"
+ ]
+}

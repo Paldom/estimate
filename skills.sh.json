@@ -1,0 +1,16 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Estimate",
+      "description": "Measure a codebase, find the logged projects it resembles, and get a manday range you can defend instead of a gut number.",
+      "skills": ["estimate-project"]
+    },
+    {
+      "title": "Remember",
+      "description": "Build the only thing that makes estimates better over time: anonymized records of what past projects were and what they really cost.",
+      "skills": ["log-project"]
+    }
+  ]
+}

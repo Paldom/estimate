@@ -1,0 +1,11 @@
+{
+  "name": "estimate",
+  "description": "Agent skill that estimates a software project's complexity and man-day effort from 50+ measurable metrics and anonymized data points from past real-life projects.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Paldom",
+    "url": "https://github.com/Paldom"
+  },
+  "homepage": "https://github.com/Paldom/estimate",
+  "license": "MIT"
+}

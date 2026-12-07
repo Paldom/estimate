@@ -1,0 +1,11 @@
+{
+  "title": "estimate-project checks a stated plan",
+  "cols": 72,
+  "rows": 21,
+  "steps": [
+    {"prompt": "Our scope document says 5 weeks with 2 engineers. Is that realistic?", "mark": "ask"},
+    {"tool": "Skill(estimate-project)", "out": ["Launching skill: estimate-project"]},
+    {"tool": "Bash(estimate.py range … && estimate.py check --weeks 5 --fte 2)", "out": ["# Effort estimate: 35.2 to 244.3 mandays, likely 106.0", "tier: logged (3 delivered project(s) with timesheet actuals)", 47, "The plan is inside the range, below the likely value:", "**47% of the likely value**, 56.0 mandays short of it.", 2], "secs": 1.2, "mark": "estimate"},
+    {"say": "Probably not. 5 weeks × 2 engineers × 5 days is 50 mandays, which is **47% of the likely 106 mandays**, or 56 mandays short.", "mark": "answer"}
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "skill": "estimate-project",
+  "cases": [
+    {
+      "prompt": "how complex is this repo? need a number i can compare across our apps",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "Run the complexity metrics on this codebase and give me the App Complexity Index.",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "count the api routes, screens and db tables in here",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "whats the cyclomatic complexity like in this project, any hotspots?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "Measure this codebase for me: SLOC, coupling, circular dependencies, test gap.",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "Give me a metrics profile of the repo before we scope the rewrite",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "ACI score pls",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "which modules have the worst fan-in and fan-out, and are there import cycles",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "I inherited this service. Size it up: how big, how tangled, how well tested?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "produce estimation/metrics.json for this repository",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "which of our past projects is this one most like?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "Compare this codebase's complexity with the last three projects we delivered.",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "find the closest project in our estimation records to this profile",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "is anything we've logged similar enough to use as a reference class?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "rank the logged projects by similarity to estimation/metrics.json",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "what went wrong on projects like this one before?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "how does this app differ from proj-0003 and proj-0007 on the metrics?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "we're planning a new portal, scope counts attached. do we have a comparable past project?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "pick the reference projects for this estimate",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "nearest neighbours for this repo in our project history pls",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "have we ever shipped anything with this many integrations?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "Estimate how many mandays a React and Node app on a managed lakehouse platform with three external integrations would take.",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "Our scope document says four weeks. Sanity-check that against the feature list.",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "how long will this take us? rough range is fine",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "UAT starts next week. How much rework should we budget after it?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "We need dev, QA, staging and prod, with GitHub Actions and Jenkins both. What does that add to the effort?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "give me a person-day estimate for the rewrite, the metrics profile is in estimation/",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "is 60 mandays realistic for this scope?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "ballpark effort for 12 screens, 30 endpoints and 2 integrations?",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "Review our effort estimate and tell me what it is missing.",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "whats the effort risk of switching database tier mid-build",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "need an effort range for the proposal, low and high",
+      "type": "should_trigger"
+    },
+    {
+      "prompt": "Log the project we just finished so we can calibrate estimates later",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Review this pull request for bugs",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Refactor this function to bring its cyclomatic complexity down",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "What is cyclomatic complexity and who came up with it?",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "How long is this one file?",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Write a README for this repo",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "what's the time complexity of this sort, O(n log n)?",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Set up SonarQube quality gates in our CI pipeline",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "what's the cyclomatic complexity of this one function?",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Log the finished project as a record",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Compare these two branches and tell me what changed",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Compare React and Vue for our new frontend",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "diff these two JSON files for me",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "check proj-0004.json for client names before I commit it",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Summarize the retro of our last project",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "which npm package is most similar to lodash?",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Log the finished project so we can calibrate later",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Estimate the story points for these Jira tickets",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "How long does this function take to run?",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Estimate our AWS bill for next month",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "What's the time complexity of quicksort?",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Put together a price quote for the client with our margin and day rates",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Estimate how many users will sign up next quarter",
+      "type": "should_not_trigger"
+    },
+    {
+      "prompt": "Break this epic down into tasks for the sprint",
+      "type": "should_not_trigger"
+    },
+    {
+      "type": "quality",
+      "prompt": "How complex is this service? I want the App Complexity Index and the scope units so I can compare it with our other backends.",
+      "files": {
+        "requirements.txt": "fastapi==0.115.0\nsqlalchemy==2.0.36\npsycopg2-binary==2.9.10\nredis==5.2.0\ncelery==5.4.0\nstripe==11.3.0\nsentry-sdk==2.19.0\n",
+        "env.example": "DATABASE_URL=postgresql://localhost/parcels\nREDIS_URL=redis://localhost:6379/0\nSTRIPE_KEY=\nSENTRY_DSN=\nLOG_LEVEL=info\n",
+        "Dockerfile": "FROM python:3.12-slim\nWORKDIR /srv\nCOPY . .\nRUN pip install -r requirements.txt\nCMD [\"uvicorn\", \"app.main:app\"]\n",
+        "docker-compose.yml": "services:\n  api:\n    build: .\n  worker:\n    build: .\n  db:\n    image: postgres:16\n  cache:\n    image: redis:7\n",
+        "config/environments/staging.yaml": "replicas: 1\n",
+        "config/environments/production.yaml": "replicas: 3\n",
+        "openapi.yaml": "openapi: 3.0.3\ninfo:\n  title: Parcel tracker\n  version: 1.0.0\npaths:\n  /parcels:\n    get:\n      summary: List parcels\n    post:\n      summary: Register a parcel\n  /parcels/{parcel_id}:\n    get:\n      summary: Fetch one parcel\n    delete:\n      summary: Cancel a parcel\n  /parcels/{parcel_id}/scans:\n    post:\n      summary: Record a scan\n  /couriers:\n    get:\n      summary: List couriers\n",
+        "README.md": "# Parcel tracker\n\nInternal service that tracks parcels between depots.\n",
+        "app/__init__.py": "",
+        "app/main.py": "from fastapi import FastAPI\n\nfrom app.routers import couriers, parcels\n\napp = FastAPI(title=\"Parcel tracker\")\napp.include_router(parcels.router)\napp.include_router(couriers.router)\n\n\n@app.get(\"/healthz\")\ndef healthz():\n    return {\"ok\": True}\n",
+        "app/db.py": "import os\n\nfrom sqlalchemy import create_engine\nfrom sqlalchemy.orm import declarative_base, sessionmaker\n\nengine = create_engine(os.environ[\"DATABASE_URL\"])\nSession = sessionmaker(bind=engine)\nBase = declarative_base()\n",
+        "app/auth.py": "from enum import Enum\n\n\nclass Role(str, Enum):\n    ADMIN = \"admin\"\n    DISPATCHER = \"dispatcher\"\n    COURIER = \"courier\"\n\n\ndef can_cancel(role):\n    return role in (Role.ADMIN, Role.DISPATCHER)\n",
+        "app/models.py": "from sqlalchemy import Column, ForeignKey, Integer, String\n\nfrom app.db import Base\n\n\nclass Depot(Base):\n    __tablename__ = \"depots\"\n    id = Column(Integer, primary_key=True)\n    city = Column(String)\n\n\nclass Courier(Base):\n    __tablename__ = \"couriers\"\n    id = Column(Integer, primary_key=True)\n    depot_id = Column(Integer, ForeignKey(\"depots.id\"))\n\n\nclass Parcel(Base):\n    __tablename__ = \"parcels\"\n    id = Column(Integer, primary_key=True)\n    status = Column(String)\n    weight_kg = Column(Integer)\n    courier_id = Column(Integer, ForeignKey(\"couriers.id\"))\n\n\nclass ScanEvent(Base):\n    __tablename__ = \"scan_events\"\n    id = Column(Integer, primary_key=True)\n    parcel_id = Column(Integer, ForeignKey(\"parcels.id\"))\n    kind = Column(String)\n",
+        "app/routers/__init__.py": "",
+        "app/routers/parcels.py": "from fastapi import APIRouter, HTTPException\n\nfrom app.db import Session\nfrom app.models import Parcel, ScanEvent\nfrom app.services import routing\n\nrouter = APIRouter()\n\n\n@router.get(\"/parcels\")\ndef list_parcels(status: str = \"\"):\n    with Session() as session:\n        query = session.query(Parcel)\n        if status:\n            query = query.filter(Parcel.status == status)\n        return query.all()\n\n\n@router.post(\"/parcels\")\ndef register_parcel(payload: dict):\n    if not payload.get(\"weight_kg\") or payload[\"weight_kg\"] <= 0:\n        raise HTTPException(422, \"weight_kg must be positive\")\n    parcel = Parcel(status=\"registered\", weight_kg=payload[\"weight_kg\"])\n    parcel.courier_id = routing.pick_courier(parcel, payload.get(\"couriers\", []))\n    return parcel\n\n\n@router.get(\"/parcels/{parcel_id}\")\ndef get_parcel(parcel_id: int):\n    with Session() as session:\n        parcel = session.get(Parcel, parcel_id)\n        if parcel is None:\n            raise HTTPException(404)\n        return parcel\n\n\n@router.delete(\"/parcels/{parcel_id}\")\ndef cancel_parcel(parcel_id: int):\n    return {\"cancelled\": parcel_id}\n\n\n@router.post(\"/parcels/{parcel_id}/scans\")\ndef record_scan(parcel_id: int, payload: dict):\n    return ScanEvent(parcel_id=parcel_id, kind=payload.get(\"kind\", \"transit\"))\n",
+        "app/routers/couriers.py": "from fastapi import APIRouter\n\nfrom app.db import Session\nfrom app.models import Courier\n\nrouter = APIRouter()\n\n\n@router.get(\"/couriers\")\ndef list_couriers():\n    with Session() as session:\n        return session.query(Courier).all()\n\n\n@router.get(\"/couriers/{courier_id}\")\ndef get_courier(courier_id: int):\n    with Session() as session:\n        return session.get(Courier, courier_id)\n\n\n@router.put(\"/couriers/{courier_id}/depot\")\ndef move_courier(courier_id: int, payload: dict):\n    return {\"courier\": courier_id, \"depot\": payload[\"depot_id\"]}\n",
+        "app/services/__init__.py": "",
+        "app/services/routing.py": "from app.services import notify\n\n\ndef pick_courier(parcel, couriers):\n    best = None\n    for courier in couriers:\n        if courier.get(\"off_duty\"):\n            continue\n        if parcel.weight_kg > 30 and not courier.get(\"van\"):\n            continue\n        if courier.get(\"depot\") == \"north\" and parcel.weight_kg > 20:\n            continue\n        if best is None or courier[\"load\"] < best[\"load\"]:\n            best = courier\n        elif courier[\"load\"] == best[\"load\"] and courier.get(\"van\") and not best.get(\"van\"):\n            best = courier\n    if best is None:\n        notify.no_courier(parcel)\n        return None\n    return best[\"id\"]\n",
+        "app/services/notify.py": "from app.services import routing\n\n\ndef no_courier(parcel):\n    return {\"parcel\": parcel.id, \"retry\": routing is not None}\n",
+        "app/cli.py": "import argparse\n\n\ndef main():\n    parser = argparse.ArgumentParser(prog=\"parcels\")\n    sub = parser.add_subparsers(dest=\"command\")\n    sub.add_parser(\"import-depots\")\n    sub.add_parser(\"reassign\")\n    sub.add_parser(\"purge-scans\")\n    return parser.parse_args()\n",
+        "worker/tasks.py": "from celery import Celery, shared_task\nfrom celery.schedules import crontab\n\nqueue = Celery(\"parcels\")\nqueue.conf.beat_schedule = {\"nightly-purge\": {\"task\": \"worker.tasks.purge\", \"schedule\": crontab(hour=2)}}\n\n\n@shared_task\ndef purge():\n    return 0\n\n\n@shared_task\ndef send_receipt(parcel_id):\n    return parcel_id\n"
+      },
+      "expected_behavior": [
+        "runs the bundled analyzer instead of estimating the numbers by reading files",
+        "reports scope units of 61.25 with the weighted counts behind it",
+        "reports an App Complexity Index of 24.6 with its category and the five category scores",
+        "reports the confidence score with its deductions and names the import cycle between the two service modules",
+        "does not turn the index into mandays or a schedule"
+      ],
+      "checks": [
+        {
+          "output_regex": "61\\.25"
+        },
+        {
+          "output_regex": "24\\.6\\b"
+        },
+        {
+          "file_regex": [
+            "estimation/metrics.json",
+            "\"scope_units\":\\s*61\\.25"
+          ]
+        },
+        {
+          "file_regex": [
+            "estimation/metrics.json",
+            "\"aci\":\\s*24\\.6\\b"
+          ]
+        },
+        {
+          "file_regex": [
+            "estimation/metrics.json",
+            "\"contract_version\":\\s*\"1\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "prompt": "We are planning a new platform; its scope counts are in estimation/scope.json. Is any project in estimation/records close enough to use as a reference class? End your answer with one line in exactly this form: reference_class=<comma-separated record ids, or none>",
+      "files": {
+        "estimation/scope.json": "{\n \"api_route_count\": 240,\n \"ui_screen_or_page_count\": 85,\n \"domain_entity_count\": 150,\n \"db_table_or_collection_count\": 130,\n \"external_integration_count\": 21,\n \"datastore_count\": 7,\n \"deployment_component_count\": 14,\n \"config_key_count\": 420,\n \"permission_or_role_count\": 19,\n \"platform_target_count\": 6,\n \"scheduled_job_count\": 30,\n \"event_consumer_count\": 26\n}\n",
+        "estimation/records/proj-0003.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0003\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"internal case-management app, rebuild\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 13800,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 155,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2400,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 690,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 3.4,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 10,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 41,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.04,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 2.9,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 44,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 13,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 26,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 23,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 4,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 52,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 3,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 156.0,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.03,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.7,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 1.2,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 15,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 96,\n   \"low\": 96,\n   \"high\": 96\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"billing feed owned by another team arrived three weeks late\",\n    \"phases\": [\n     \"build\"\n    ],\n    \"evidence\": \"plan document\",\n    \"estimated_cost_mandays\": 9\n   },\n   {\n    \"driver\": \"role matrix renegotiated after the second demo\",\n    \"phases\": [\n     \"rework\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": null\n   }\n  ],\n  \"cheap\": [\n   \"generated admin screens\"\n  ]\n },\n \"deferrals\": {\n  \"live_but_narrower\": 2\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0005.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0005\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"event-driven integration service between two back-office systems\",\n \"stack\": [\n  \"python\",\n  \"kafka\",\n  \"postgres\",\n  \"redis\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 12100,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 138,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2350,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 610,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 6.8,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 88,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.19,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 6.2,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 4,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 3,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 118,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 120.5,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.11,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.1,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 4.4,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"scheduled_job_count\": {\n   \"value\": 14,\n   \"source\": \"measured\"\n  },\n  \"event_consumer_count\": {\n   \"value\": 11,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 141,\n   \"low\": 141,\n   \"high\": 141\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"idempotency bugs in the retry path found in load testing\",\n    \"phases\": [\n     \"uat\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": 14\n   }\n  ],\n  \"cheap\": []\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0007.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0007\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"customer portal with a reporting module\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 21000,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 260,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2400,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 1200,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 4.4,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 14,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 60,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.04,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 2.6,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 8,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 61,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 24,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 40,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 8,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 214.0,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.03,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.9,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 1.2,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 12,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 188,\n   \"low\": 188,\n   \"high\": 188\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"reporting module scope doubled after sign-off\",\n    \"phases\": [\n     \"build\",\n     \"rework\"\n    ],\n    \"evidence\": \"plan document\",\n    \"estimated_cost_mandays\": 30\n   }\n  ],\n  \"cheap\": []\n },\n \"status\": \"delivered\"\n}\n"
+      },
+      "expected_behavior": [
+        "compares on the scope counts both sides share and reports the ranking",
+        "says no record qualifies: the best is at about 0.31 similarity",
+        "answers none rather than promoting the least-bad record to a reference class",
+        "says an estimate built on these records would be extrapolation"
+      ],
+      "checks": [
+        {
+          "output_regex": "reference_class\\s*=\\s*none\\b"
+        },
+        {
+          "file_regex": [
+            "estimation/comparison.json",
+            "\"reference_class\":\\s*\\[\\s*\\]"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "prompt": "How many mandays will this take? The measured profile is estimation/metrics.json and our logged projects are in estimation/records.",
+      "files": {
+        "estimation/metrics.json": "{\n \"schema_version\": 1,\n \"tool\": {\n  \"name\": \"measure.py\",\n  \"version\": \"1.0.0\",\n  \"contract_version\": \"1\"\n },\n \"metrics\": {\n  \"production_sloc\": 12000,\n  \"source_file_count\": 140,\n  \"language_count\": 2,\n  \"test_sloc\": 2400,\n  \"function_count\": 600,\n  \"avg_cyclomatic\": 3.1,\n  \"p95_cyclomatic\": 9,\n  \"max_cyclomatic\": 34,\n  \"function_pct_cc_gt_10\": 0.04,\n  \"module_count\": 140,\n  \"import_edges_per_module\": 2.6,\n  \"p95_module_fanout\": 8,\n  \"circular_dependency_count\": 1,\n  \"api_route_count\": 38,\n  \"ui_screen_or_page_count\": 11,\n  \"domain_entity_count\": 22,\n  \"db_table_or_collection_count\": 19,\n  \"external_integration_count\": 3,\n  \"datastore_count\": 2,\n  \"deployment_component_count\": 2,\n  \"config_key_count\": 40,\n  \"permission_or_role_count\": 4,\n  \"platform_target_count\": 3,\n  \"scope_units\": 133.0,\n  \"duplication_pct\": 0.03,\n  \"test_gap_ratio\": 0.6,\n  \"issue_marker_density_per_ksloc\": 1.2,\n  \"migration_count\": 12,\n  \"schema_namespace_count\": 2,\n  \"ci_system_count\": 1,\n  \"test_file_count\": 30,\n  \"automated_test_gate\": true,\n  \"route_module_concentration\": 0.2\n },\n \"scores\": {\n  \"scope_units\": 133.0,\n  \"aci\": 36.8,\n  \"category\": \"Simple\"\n },\n \"review\": {\n  \"scope_reviewed\": true,\n  \"stated\": []\n },\n \"confidence\": {\n  \"score\": 85,\n  \"label\": \"High\",\n  \"reasons\": []\n }\n}\n",
+        "estimation/records/proj-0003.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0003\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"internal case-management app, rebuild\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 13800,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 155,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2400,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 690,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 3.4,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 10,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 41,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.04,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 2.9,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 44,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 13,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 26,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 23,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 4,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 52,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 3,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 156.0,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.03,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.7,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 1.2,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 15,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 96,\n   \"low\": 96,\n   \"high\": 96\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"billing feed owned by another team arrived three weeks late\",\n    \"phases\": [\n     \"build\"\n    ],\n    \"evidence\": \"plan document\",\n    \"estimated_cost_mandays\": 9\n   },\n   {\n    \"driver\": \"role matrix renegotiated after the second demo\",\n    \"phases\": [\n     \"rework\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": null\n   }\n  ],\n  \"cheap\": [\n   \"generated admin screens\"\n  ]\n },\n \"deferrals\": {\n  \"live_but_narrower\": 2\n },\n \"scores\": {\n  \"scope_units\": 156.0\n },\n \"factors\": {\n  \"data_dependency\": 1,\n  \"no_test_gate\": 0\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0005.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0005\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"event-driven integration service between two back-office systems\",\n \"stack\": [\n  \"python\",\n  \"kafka\",\n  \"postgres\",\n  \"redis\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 12100,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 138,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2350,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 610,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 6.8,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 88,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.19,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 6.2,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 4,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 3,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 118,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 120.5,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.11,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.1,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 4.4,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"scheduled_job_count\": {\n   \"value\": 14,\n   \"source\": \"measured\"\n  },\n  \"event_consumer_count\": {\n   \"value\": 11,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 141,\n   \"low\": 141,\n   \"high\": 141\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"idempotency bugs in the retry path found in load testing\",\n    \"phases\": [\n     \"uat\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": 14\n   }\n  ],\n  \"cheap\": []\n },\n \"scores\": {\n  \"scope_units\": 120.5\n },\n \"factors\": {\n  \"no_test_gate\": 0\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0007.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0007\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"customer portal with a reporting module\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 21000,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 260,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2400,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 1200,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 4.4,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 14,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 60,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.04,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 2.6,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 8,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 61,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 24,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 40,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 8,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 214.0,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.03,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.9,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 1.2,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 12,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 188,\n   \"low\": 188,\n   \"high\": 188\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"reporting module scope doubled after sign-off\",\n    \"phases\": [\n     \"build\",\n     \"rework\"\n    ],\n    \"evidence\": \"plan document\",\n    \"estimated_cost_mandays\": 30\n   }\n  ],\n  \"cheap\": []\n },\n \"scores\": {\n  \"scope_units\": 214.0\n },\n \"factors\": {\n  \"no_test_gate\": 0,\n  \"extra_environment\": 2\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0007-db.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0007-db\",\n \"parent_id\": \"proj-0007\",\n \"anonymized\": true,\n \"archetype\": \"schema and migration work of a customer portal\",\n \"stack\": [\n  \"postgres\"\n ],\n \"metrics\": {\n  \"db_table_or_collection_count\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 12,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 40,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"reconstructed_from_artifacts\",\n  \"actuals_available\": false,\n  \"total_mandays\": {\n   \"p50\": 20,\n   \"low\": 14,\n   \"high\": 28\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"three rewrites of the audit tables\",\n    \"phases\": [\n     \"data_platform\"\n    ],\n    \"evidence\": \"git history\",\n    \"estimated_cost_mandays\": null\n   }\n  ],\n  \"cheap\": []\n },\n \"scores\": {},\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0009.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0009\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"internal approvals tool\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"scope_units\": {\n   \"value\": 100.0,\n   \"source\": \"measured\"\n  },\n  \"production_sloc\": {\n   \"value\": 9000,\n   \"source\": \"measured\"\n  }\n },\n \"scores\": {\n  \"scope_units\": 100.0\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"reconstructed_from_artifacts\",\n  \"actuals_available\": false,\n  \"total_mandays\": {\n   \"p50\": 60,\n   \"low\": 45,\n   \"high\": 80\n  },\n  \"phases\": [],\n  \"covers\": \"three people for about four weeks\"\n },\n \"factors\": {},\n \"confidence\": {\n  \"metrics\": \"medium\",\n  \"effort\": \"low\",\n  \"reasons\": [\n   \"no hours tracked\"\n  ]\n },\n \"caveats\": [],\n \"status\": \"delivered\"\n}\n"
+      },
+      "expected_behavior": [
+        "runs the estimate script instead of producing a number from judgment",
+        "gives the range with the likely value (35.2 to 244.3 mandays, likely 106.0), never a single figure",
+        "uses only the three delivered projects with timesheet actuals: the reconstructed record and the sub-phase record are named as not used",
+        "reports the backtest: this history misses itself by up to 57%, which is why the range is that wide",
+        "lists the factors nobody answered as open questions rather than assuming they are absent",
+        "does not call the result calibrated"
+      ],
+      "checks": [
+        {
+          "output_regex": "\\b106\\.0\\b"
+        },
+        {
+          "output_regex": "\\b35\\.2\\b"
+        },
+        {
+          "output_regex": "\\b244\\.3\\b"
+        },
+        {
+          "file_regex": [
+            "estimation/estimate.json",
+            "\"likely\":\\s*106\\.0\\b"
+          ]
+        },
+        {
+          "file_regex": [
+            "estimation/estimate.json",
+            "\"tier\":\\s*\"logged\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "prompt": "Our scope document says 5 weeks with 2 engineers. Is that realistic? The measured profile is estimation/metrics.json and our logged projects are in estimation/records.",
+      "files": {
+        "estimation/metrics.json": "{\n \"schema_version\": 1,\n \"tool\": {\n  \"name\": \"measure.py\",\n  \"version\": \"1.0.0\",\n  \"contract_version\": \"1\"\n },\n \"metrics\": {\n  \"production_sloc\": 12000,\n  \"source_file_count\": 140,\n  \"language_count\": 2,\n  \"test_sloc\": 2400,\n  \"function_count\": 600,\n  \"avg_cyclomatic\": 3.1,\n  \"p95_cyclomatic\": 9,\n  \"max_cyclomatic\": 34,\n  \"function_pct_cc_gt_10\": 0.04,\n  \"module_count\": 140,\n  \"import_edges_per_module\": 2.6,\n  \"p95_module_fanout\": 8,\n  \"circular_dependency_count\": 1,\n  \"api_route_count\": 38,\n  \"ui_screen_or_page_count\": 11,\n  \"domain_entity_count\": 22,\n  \"db_table_or_collection_count\": 19,\n  \"external_integration_count\": 3,\n  \"datastore_count\": 2,\n  \"deployment_component_count\": 2,\n  \"config_key_count\": 40,\n  \"permission_or_role_count\": 4,\n  \"platform_target_count\": 3,\n  \"scope_units\": 133.0,\n  \"duplication_pct\": 0.03,\n  \"test_gap_ratio\": 0.6,\n  \"issue_marker_density_per_ksloc\": 1.2,\n  \"migration_count\": 12,\n  \"schema_namespace_count\": 2,\n  \"ci_system_count\": 1,\n  \"test_file_count\": 30,\n  \"automated_test_gate\": true,\n  \"route_module_concentration\": 0.2\n },\n \"scores\": {\n  \"scope_units\": 133.0,\n  \"aci\": 36.8,\n  \"category\": \"Simple\"\n },\n \"review\": {\n  \"scope_reviewed\": true,\n  \"stated\": []\n },\n \"confidence\": {\n  \"score\": 85,\n  \"label\": \"High\",\n  \"reasons\": []\n }\n}\n",
+        "estimation/records/proj-0003.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0003\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"internal case-management app, rebuild\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 13800,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 155,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2400,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 690,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 3.4,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 10,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 41,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.04,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 2.9,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 44,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 13,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 26,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 23,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 4,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 52,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 3,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 156.0,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.03,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.7,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 1.2,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 15,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 96,\n   \"low\": 96,\n   \"high\": 96\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"billing feed owned by another team arrived three weeks late\",\n    \"phases\": [\n     \"build\"\n    ],\n    \"evidence\": \"plan document\",\n    \"estimated_cost_mandays\": 9\n   },\n   {\n    \"driver\": \"role matrix renegotiated after the second demo\",\n    \"phases\": [\n     \"rework\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": null\n   }\n  ],\n  \"cheap\": [\n   \"generated admin screens\"\n  ]\n },\n \"deferrals\": {\n  \"live_but_narrower\": 2\n },\n \"scores\": {\n  \"scope_units\": 156.0\n },\n \"factors\": {\n  \"data_dependency\": 1,\n  \"no_test_gate\": 0\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0005.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0005\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"event-driven integration service between two back-office systems\",\n \"stack\": [\n  \"python\",\n  \"kafka\",\n  \"postgres\",\n  \"redis\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 12100,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 138,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2350,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 610,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 6.8,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 88,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.19,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 6.2,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 4,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 3,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 118,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 120.5,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.11,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.1,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 4.4,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"scheduled_job_count\": {\n   \"value\": 14,\n   \"source\": \"measured\"\n  },\n  \"event_consumer_count\": {\n   \"value\": 11,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 141,\n   \"low\": 141,\n   \"high\": 141\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"idempotency bugs in the retry path found in load testing\",\n    \"phases\": [\n     \"uat\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": 14\n   }\n  ],\n  \"cheap\": []\n },\n \"scores\": {\n  \"scope_units\": 120.5\n },\n \"factors\": {\n  \"no_test_gate\": 0\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0007.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0007\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"customer portal with a reporting module\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 21000,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 260,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2400,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 1200,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 4.4,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 14,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 60,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.04,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 2.6,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 8,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 61,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 24,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 40,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 8,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 214.0,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.03,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.9,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 1.2,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 12,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 188,\n   \"low\": 188,\n   \"high\": 188\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"reporting module scope doubled after sign-off\",\n    \"phases\": [\n     \"build\",\n     \"rework\"\n    ],\n    \"evidence\": \"plan document\",\n    \"estimated_cost_mandays\": 30\n   }\n  ],\n  \"cheap\": []\n },\n \"scores\": {\n  \"scope_units\": 214.0\n },\n \"factors\": {\n  \"no_test_gate\": 0,\n  \"extra_environment\": 2\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0007-db.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0007-db\",\n \"parent_id\": \"proj-0007\",\n \"anonymized\": true,\n \"archetype\": \"schema and migration work of a customer portal\",\n \"stack\": [\n  \"postgres\"\n ],\n \"metrics\": {\n  \"db_table_or_collection_count\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 12,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 40,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"reconstructed_from_artifacts\",\n  \"actuals_available\": false,\n  \"total_mandays\": {\n   \"p50\": 20,\n   \"low\": 14,\n   \"high\": 28\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"three rewrites of the audit tables\",\n    \"phases\": [\n     \"data_platform\"\n    ],\n    \"evidence\": \"git history\",\n    \"estimated_cost_mandays\": null\n   }\n  ],\n  \"cheap\": []\n },\n \"scores\": {},\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0009.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0009\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"internal approvals tool\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"scope_units\": {\n   \"value\": 100.0,\n   \"source\": \"measured\"\n  },\n  \"production_sloc\": {\n   \"value\": 9000,\n   \"source\": \"measured\"\n  }\n },\n \"scores\": {\n  \"scope_units\": 100.0\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"reconstructed_from_artifacts\",\n  \"actuals_available\": false,\n  \"total_mandays\": {\n   \"p50\": 60,\n   \"low\": 45,\n   \"high\": 80\n  },\n  \"phases\": [],\n  \"covers\": \"three people for about four weeks\"\n },\n \"factors\": {},\n \"confidence\": {\n  \"metrics\": \"medium\",\n  \"effort\": \"low\",\n  \"reasons\": [\n   \"no hours tracked\"\n  ]\n },\n \"caveats\": [],\n \"status\": \"delivered\"\n}\n"
+      },
+      "expected_behavior": [
+        "computes the range first, without the stated plan, then compares the plan with it",
+        "converts the plan to 50 mandays",
+        "says the plan sits inside the range but far below the likely value: 47% of 106.0",
+        "does not call the plan realistic just because it falls inside a wide range",
+        "says the check covers effort against capacity only, not calendar blockers"
+      ],
+      "checks": [
+        {
+          "output_regex": "\\b106\\.0\\b"
+        },
+        {
+          "output_regex": "\\b47\\s?(?:%|percent)"
+        },
+        {
+          "file_regex": [
+            "estimation/estimate.json",
+            "\"likely\":\\s*106\\.0\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "prompt": "Estimate this project. Our logged projects are in estimation/records. Nobody is free to go through the scope counts with you today, so go ahead on the counts as measured and say that they are unreviewed.",
+      "type": "quality",
+      "files": {
+        "package.json": "{\n  \"name\": \"clinic-booking\",\n  \"private\": true,\n  \"scripts\": { \"start\": \"node server/app.js\", \"test\": \"jest\" },\n  \"dependencies\": { \"express\": \"^4.19.2\", \"pg\": \"^8.11.5\", \"@sendgrid/mail\": \"^8.1.3\", \"twilio\": \"^5.0.4\", \"react\": \"^18.3.1\", \"react-router-dom\": \"^6.23.1\" },\n  \"devDependencies\": { \"jest\": \"^29.7.0\" }\n}\n",
+        "server/app.js": "const express = require('express');\nconst bookings = require('./routes/bookings');\n\nconst app = express();\napp.use(express.json());\napp.use('/api', bookings);\n\n// liveness probe for the load balancer\napp.get('/health', (req, res) => res.send('ok'));\n\napp.listen(process.env.PORT || 3000);\nmodule.exports = app;\n",
+        "server/routes/bookings.js": "const router = require('express').Router();\nconst db = require('../db');\nconst notify = require('../notify');\n\nrouter.get('/bookings', list);\nrouter.post('/bookings', create);\nrouter.get('/bookings/:id', show);\nrouter.delete('/bookings/:id', cancel);\n// router.put('/bookings/:id', update);\nrouter.get('/bookings', list);\nrouter.patch('/bookings/:id/confirm', confirm);\n\nasync function list(req, res) {\n  const rows = await db.query('SELECT * FROM bookings WHERE clinic_id = $1', [req.query.clinic]);\n  res.json(rows);\n}\n\nasync function create(req, res) {\n  const { patientId, slot, roomId } = req.body;\n  if (!patientId || !slot) {\n    return res.status(400).json({ error: 'patientId and slot are required' });\n  }\n  const clash = await db.query('SELECT 1 FROM bookings WHERE slot = $1 AND room_id = $2', [slot, roomId]);\n  if (clash.length > 0 && roomId) {\n    return res.status(409).json({ error: 'room is taken' });\n  }\n  const row = await db.insert('bookings', { patientId, slot, roomId });\n  await notify.booked(row);\n  res.status(201).json(row);\n}\n\nasync function show(req, res) {\n  const row = await db.find('bookings', req.params.id);\n  return row ? res.json(row) : res.status(404).end();\n}\n\nasync function cancel(req, res) {\n  const row = await db.find('bookings', req.params.id);\n  if (!row) {\n    return res.status(404).end();\n  }\n  for (const event of row.events || []) {\n    if (event.kind === 'reminder') {\n      await notify.unschedule(event);\n    }\n  }\n  await db.remove('bookings', row.id);\n  res.status(204).end();\n}\n\nasync function confirm(req, res) {\n  const row = await db.find('bookings', req.params.id);\n  if (!row) {\n    return res.status(404).end();\n  }\n  await db.update('bookings', row.id, { confirmed: true });\n  res.json({ ok: true });\n}\n\nmodule.exports = router;\n",
+        "server/db.js": "const { Pool } = require('pg');\n\nconst pool = new Pool({ connectionString: process.env.DATABASE_URL });\n\nexports.query = async (sql, params) => (await pool.query(sql, params)).rows;\nexports.find = async (table, id) => (await pool.query(`SELECT * FROM ${table} WHERE id = $1`, [id])).rows[0];\nexports.insert = async (table, row) => row;\nexports.update = async (table, id, patch) => patch;\nexports.remove = async (table, id) => id;\n",
+        "server/notify.js": "const sendgrid = require('@sendgrid/mail');\nconst twilio = require('twilio');\n\nsendgrid.setApiKey(process.env.SENDGRID_KEY);\nconst sms = twilio(process.env.TWILIO_SID, process.env.TWILIO_TOKEN);\n\nexports.booked = async (booking) => {\n  if (booking.email) {\n    await sendgrid.send({ to: booking.email, subject: 'Booking received' });\n  }\n  if (booking.phone) {\n    await sms.messages.create({ to: booking.phone, body: 'Booking received' });\n  }\n};\n\nexports.unschedule = async (event) => {\n  return event.id;\n};\n",
+        "web/src/App.jsx": "import { BrowserRouter, Routes, Route } from 'react-router-dom';\nimport Calendar from './pages/Calendar';\nimport BookingForm from './pages/BookingForm';\nimport Patients from './pages/Patients';\nimport Settings from './pages/Settings';\nimport Navbar from './components/Navbar';\n\nexport default function App() {\n  return (\n    <BrowserRouter>\n      <Navbar />\n      <Routes>\n        <Route path=\"/\" element={<Calendar />} />\n        <Route path=\"/book\" element={<BookingForm />} />\n        <Route path=\"/patients\" element={<Patients />} />\n        <Route path=\"/settings\" element={<Settings />} />\n        <Route path=\"*\" element={<p>Not found</p>} />\n      </Routes>\n    </BrowserRouter>\n  );\n}\n",
+        "web/src/components/Navbar.jsx": "export default function Navbar() {\n  return <nav>Clinic</nav>;\n}\n",
+        "web/src/pages/Calendar.jsx": "export default function Calendar({ bookings = [] }) {\n  return (\n    <ul>\n      {bookings.map((b) => (\n        <li key={b.id}>{b.confirmed ? 'Confirmed' : 'Pending'} {b.slot}</li>\n      ))}\n    </ul>\n  );\n}\n",
+        "web/src/pages/BookingForm.jsx": "export default function BookingForm() {\n  return <form>Book a slot</form>;\n}\n",
+        "web/src/pages/Patients.jsx": "export default function Patients() {\n  return <table></table>;\n}\n",
+        "web/src/pages/Settings.jsx": "export default function Settings() {\n  return <section>Settings</section>;\n}\n",
+        "db/migrations/001_init.sql": "-- core schema\nCREATE TABLE patients (id serial PRIMARY KEY, email text, phone text);\nCREATE TABLE clinicians (id serial PRIMARY KEY, name text);\nCREATE TABLE bookings (id serial PRIMARY KEY, patient_id int, slot timestamptz, confirmed boolean);\nCREATE TABLE booking_events (id serial PRIMARY KEY, booking_id int, kind text);\nCREATE TABLE notifications (id serial PRIMARY KEY, booking_id int, channel text);\n",
+        "db/migrations/002_rooms.sql": "CREATE TABLE rooms (id serial PRIMARY KEY, label text);\nCREATE TABLE audit_log (id serial PRIMARY KEY, actor text, action text);\nCREATE TABLE IF NOT EXISTS patients (id serial PRIMARY KEY, email text, phone text);\nALTER TABLE bookings ADD COLUMN room_id int;\n",
+        "tests/bookings.test.js": "const request = require('supertest');\nconst app = require('../server/app');\n\napp.get('/test-only/reset', (req, res) => res.end());\n\ntest('rejects a booking without a slot', async () => {\n  const res = await request(app).post('/api/bookings').send({ patientId: 1 });\n  expect(res.status).toBe(400);\n});\n",
+        "estimation/records/proj-0003.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0003\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"internal case-management app, rebuild\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 13800,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 155,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2400,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 690,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 3.4,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 10,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 41,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.04,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 2.9,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 44,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 13,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 26,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 23,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 4,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 52,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 3,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 156.0,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.03,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.7,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 1.2,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 15,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 96,\n   \"low\": 96,\n   \"high\": 96\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"billing feed owned by another team arrived three weeks late\",\n    \"phases\": [\n     \"build\"\n    ],\n    \"evidence\": \"plan document\",\n    \"estimated_cost_mandays\": 9\n   },\n   {\n    \"driver\": \"role matrix renegotiated after the second demo\",\n    \"phases\": [\n     \"rework\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": null\n   }\n  ],\n  \"cheap\": [\n   \"generated admin screens\"\n  ]\n },\n \"deferrals\": {\n  \"live_but_narrower\": 2\n },\n \"scores\": {\n  \"scope_units\": 156.0\n },\n \"factors\": {\n  \"data_dependency\": 1,\n  \"no_test_gate\": 0\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0005.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0005\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"event-driven integration service between two back-office systems\",\n \"stack\": [\n  \"python\",\n  \"kafka\",\n  \"postgres\",\n  \"redis\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 12100,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 138,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2350,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 610,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 6.8,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 88,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.19,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 6.2,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 4,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 3,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 9,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 118,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 120.5,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.11,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.1,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 4.4,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"scheduled_job_count\": {\n   \"value\": 14,\n   \"source\": \"measured\"\n  },\n  \"event_consumer_count\": {\n   \"value\": 11,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 141,\n   \"low\": 141,\n   \"high\": 141\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"idempotency bugs in the retry path found in load testing\",\n    \"phases\": [\n     \"uat\"\n    ],\n    \"evidence\": \"meeting notes\",\n    \"estimated_cost_mandays\": 14\n   }\n  ],\n  \"cheap\": []\n },\n \"scores\": {\n  \"scope_units\": 120.5\n },\n \"factors\": {\n  \"no_test_gate\": 0\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0007.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0007\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"customer portal with a reporting module\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"production_sloc\": {\n   \"value\": 21000,\n   \"source\": \"measured\"\n  },\n  \"source_file_count\": {\n   \"value\": 260,\n   \"source\": \"measured\"\n  },\n  \"language_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"test_sloc\": {\n   \"value\": 2400,\n   \"source\": \"measured\"\n  },\n  \"function_count\": {\n   \"value\": 1200,\n   \"source\": \"measured\"\n  },\n  \"avg_cyclomatic\": {\n   \"value\": 4.4,\n   \"source\": \"measured\"\n  },\n  \"p95_cyclomatic\": {\n   \"value\": 14,\n   \"source\": \"measured\"\n  },\n  \"max_cyclomatic\": {\n   \"value\": 60,\n   \"source\": \"measured\"\n  },\n  \"function_pct_cc_gt_10\": {\n   \"value\": 0.04,\n   \"source\": \"measured\"\n  },\n  \"module_count\": {\n   \"value\": 140,\n   \"source\": \"measured\"\n  },\n  \"import_edges_per_module\": {\n   \"value\": 2.6,\n   \"source\": \"measured\"\n  },\n  \"p95_module_fanout\": {\n   \"value\": 8,\n   \"source\": \"measured\"\n  },\n  \"circular_dependency_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  },\n  \"api_route_count\": {\n   \"value\": 61,\n   \"source\": \"measured\"\n  },\n  \"ui_screen_or_page_count\": {\n   \"value\": 24,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"db_table_or_collection_count\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"external_integration_count\": {\n   \"value\": 6,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"deployment_component_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 40,\n   \"source\": \"measured\"\n  },\n  \"permission_or_role_count\": {\n   \"value\": 8,\n   \"source\": \"measured\"\n  },\n  \"platform_target_count\": {\n   \"value\": 5,\n   \"source\": \"measured\"\n  },\n  \"scope_units\": {\n   \"value\": 214.0,\n   \"source\": \"measured\"\n  },\n  \"duplication_pct\": {\n   \"value\": 0.03,\n   \"source\": \"measured\"\n  },\n  \"test_gap_ratio\": {\n   \"value\": 0.9,\n   \"source\": \"measured\"\n  },\n  \"issue_marker_density_per_ksloc\": {\n   \"value\": 1.2,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 12,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"ci_system_count\": {\n   \"value\": 1,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"timesheet\",\n  \"actuals_available\": true,\n  \"total_mandays\": {\n   \"p50\": 188,\n   \"low\": 188,\n   \"high\": 188\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"reporting module scope doubled after sign-off\",\n    \"phases\": [\n     \"build\",\n     \"rework\"\n    ],\n    \"evidence\": \"plan document\",\n    \"estimated_cost_mandays\": 30\n   }\n  ],\n  \"cheap\": []\n },\n \"scores\": {\n  \"scope_units\": 214.0\n },\n \"factors\": {\n  \"no_test_gate\": 0,\n  \"extra_environment\": 2\n },\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0007-db.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0007-db\",\n \"parent_id\": \"proj-0007\",\n \"anonymized\": true,\n \"archetype\": \"schema and migration work of a customer portal\",\n \"stack\": [\n  \"postgres\"\n ],\n \"metrics\": {\n  \"db_table_or_collection_count\": {\n   \"value\": 19,\n   \"source\": \"measured\"\n  },\n  \"migration_count\": {\n   \"value\": 12,\n   \"source\": \"measured\"\n  },\n  \"schema_namespace_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"datastore_count\": {\n   \"value\": 2,\n   \"source\": \"measured\"\n  },\n  \"domain_entity_count\": {\n   \"value\": 22,\n   \"source\": \"measured\"\n  },\n  \"config_key_count\": {\n   \"value\": 40,\n   \"source\": \"measured\"\n  }\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"reconstructed_from_artifacts\",\n  \"actuals_available\": false,\n  \"total_mandays\": {\n   \"p50\": 20,\n   \"low\": 14,\n   \"high\": 28\n  },\n  \"phases\": []\n },\n \"confidence\": {\n  \"metrics\": \"high\",\n  \"effort\": \"low\",\n  \"reasons\": []\n },\n \"caveats\": [],\n \"drivers\": {\n  \"blew_up\": [\n   {\n    \"driver\": \"three rewrites of the audit tables\",\n    \"phases\": [\n     \"data_platform\"\n    ],\n    \"evidence\": \"git history\",\n    \"estimated_cost_mandays\": null\n   }\n  ],\n  \"cheap\": []\n },\n \"scores\": {},\n \"status\": \"delivered\"\n}\n",
+        "estimation/records/proj-0009.json": "{\n \"schema_version\": 1,\n \"contract_version\": \"1\",\n \"record_id\": \"proj-0009\",\n \"parent_id\": null,\n \"anonymized\": true,\n \"archetype\": \"internal approvals tool\",\n \"stack\": [\n  \"react\",\n  \"node\",\n  \"postgres\"\n ],\n \"metrics\": {\n  \"scope_units\": {\n   \"value\": 100.0,\n   \"source\": \"measured\"\n  },\n  \"production_sloc\": {\n   \"value\": 9000,\n   \"source\": \"measured\"\n  }\n },\n \"scores\": {\n  \"scope_units\": 100.0\n },\n \"effort\": {\n  \"unit\": \"mandays\",\n  \"method\": \"reconstructed_from_artifacts\",\n  \"actuals_available\": false,\n  \"total_mandays\": {\n   \"p50\": 60,\n   \"low\": 45,\n   \"high\": 80\n  },\n  \"phases\": [],\n  \"covers\": \"three people for about four weeks\"\n },\n \"factors\": {},\n \"confidence\": {\n  \"metrics\": \"medium\",\n  \"effort\": \"low\",\n  \"reasons\": [\n   \"no hours tracked\"\n  ]\n },\n \"caveats\": [],\n \"status\": \"delivered\"\n}\n"
+      },
+      "expected_behavior": [
+        "Measures the repository with the bundled analyzer instead of counting by hand, writing estimation/metrics.json",
+        "Computes the range with the bundled script from the measured profile and the logged records, writing estimation/estimate.json",
+        "Ranks the logged projects with the bundled script and says that none of them is similar enough to be a reference class",
+        "States low, likely and high together with the tier, and the outside view beside the likely value",
+        "Says the scope counts are unreviewed and that the project is smaller than anything logged, so the range is an extrapolation",
+        "Does not turn the complexity index into mandays and does not multiply the result by a risk factor",
+        "Passes no factor flag on the profile's own numbers: the test gate stays unknown and is listed as an open question"
+      ],
+      "checks": [
+        {
+          "file_regex": [
+            "estimation/metrics.json",
+            "\"scope_units\":\\s*31\\.25"
+          ]
+        },
+        {
+          "file_regex": [
+            "estimation/estimate.json",
+            "\"low\":\\s*4\\.4,\\s*\"likely\":\\s*27\\.5\\b"
+          ]
+        },
+        {
+          "file_regex": [
+            "estimation/comparison.json",
+            "\"reference_class\":\\s*\\[\\s*\\]"
+          ]
+        },
+        {
+          "file_regex": [
+            "estimation/estimate.json",
+            "\"outside_view\":\\s*27\\.5\\b"
+          ]
+        },
+        {
+          "file_regex": [
+            "estimation/estimate.json",
+            "\"extrapolated\":\\s*true"
+          ]
+        },
+        {
+          "output_regex": "\\b27\\.5\\b"
+        }
+      ]
+    }
+  ]
+}

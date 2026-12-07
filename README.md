@@ -97,7 +97,7 @@ Both ways were run on a real agent: the same five tasks, five runs each.
 | Width of the range | Wide: padded by the worst miss of a backtest on your records, and by at least 40% | Narrower |
 | Recording a finished project with `log-project` | 20 of 20 runs | 20 of 20 runs |
 
-<sub>Measured with `scripts/live_evals.py` on Claude Code with `claude-opus-5-5`, 2026-12-04 · pass counts: each skill's `evals/evidence.jsonl` · quoted answers: run transcripts, not committed</sub>
+<sub>Measured with `scripts/live_evals.py` on Claude Code with `claude-opus-5-5`, 2026-12-04 · pass counts: each skill's `evals/evidence.jsonl` · quoted answers: run transcripts, not committed · a `license` line was added to each skill's frontmatter after measuring; nothing else in the skills changed</sub>
 
 - **Accuracy is not measured.** A run passes when the answer and the written files match what the method computes. Whether the wide computed range or the narrow hand estimate is closer to the real cost shows only on your own delivered projects.
 - **`log-project` shows no measured effect.** The agent writes an equally valid record by hand. The skill is the short path to it: one command, a scaffold and a validator.

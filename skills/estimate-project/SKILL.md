@@ -1,6 +1,7 @@
 ---
 name: estimate-project
 description: Measures codebase metrics (cyclomatic hotspots, import cycles, route and table counts, ACI complexity index), ranks logged projects by similarity, and plans effort as a manday range. Use when asked how complex or tangled a repo is, how many mandays or weeks it takes, if a plan is realistic, or which past work it resembles. Not for logging records, story points, refactoring, one function or costs.
+license: MIT
 argument-hint: "[repo path, or what to estimate]"
 ---
 

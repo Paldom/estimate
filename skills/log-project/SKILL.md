@@ -1,6 +1,7 @@
 ---
 name: log-project
 description: Writes one anonymized JSON project record into estimation/records/ with metrics and effort actuals, or validates one for schema errors, names and dates. Use when asked to log or record a delivered project, capture its actuals or final hours, or check a record before committing or sharing it. Not for effort estimates or plan checks, measuring code, similarity ranking, or anonymizing other files.
+license: MIT
 argument-hint: "[record-id or path]"
 ---
 
